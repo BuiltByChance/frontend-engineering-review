@@ -1,0 +1,13 @@
+{
+  "name": "study-04-09-performance",
+  "private": true,
+  "scripts": {
+    "baseline": "lighthouse http://127.0.0.1:8349/ --only-categories=performance --output=json --output-path=before.json --chrome-flags=\"--headless --disable-background-networking\"",
+    "fixed": "lighthouse http://127.0.0.1:8349/?reserve=1 --only-categories=performance --output=json --output-path=after.json --chrome-flags=\"--headless --disable-background-networking\"",
+    "compare": "node compare.cjs"
+  },
+  "devDependencies": {
+    "lighthouse": "13.8.0",
+    "web-vitals": "5.3.0"
+  }
+}

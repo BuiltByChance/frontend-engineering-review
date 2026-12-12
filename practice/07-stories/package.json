@@ -1,0 +1,16 @@
+{
+  "name": "study-04-07-stories",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "storybook build --disable-telemetry",
+    "dev": "storybook dev --host 127.0.0.1 --port 6347 --no-open --disable-telemetry"
+  },
+  "devDependencies": {
+    "@storybook/react-vite": "10.6.10",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "storybook": "10.6.10",
+    "vite": "7.3.8"
+  }
+}

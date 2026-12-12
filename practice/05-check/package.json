@@ -1,0 +1,18 @@
+{
+  "name": "study-04-05-check",
+  "private": true,
+  "scripts": {
+    "lint": "eslint amount.cjs",
+    "format": "prettier --check amount.cjs",
+    "jest": "jest --runInBand amount.test.js",
+    "mocha": "mocha check.spec.cjs",
+    "test": "npm run lint && npm run format && npm run jest && npm run mocha"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.39.5",
+    "eslint": "9.39.5",
+    "jest": "30.5.2",
+    "mocha": "11.8.0",
+    "prettier": "3.10.2"
+  }
+}

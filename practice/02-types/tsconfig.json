@@ -1,0 +1,7 @@
+{
+  "compilerOptions":{
+    "strict":true, "target":"ES2020", "module":"CommonJS",
+    "noEmitOnError":true, "rootDir":"src", "outDir":"out-ts"
+  },
+  "include":["src/**/*.ts"]
+}

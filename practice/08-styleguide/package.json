@@ -1,0 +1,14 @@
+{
+  "name": "study-04-08-styleguide",
+  "private": true,
+  "scripts": {
+    "build": "styleguidist build",
+    "dev": "styleguidist server"
+  },
+  "devDependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-styleguidist": "13.1.4",
+    "webpack": "5.113.0"
+  }
+}

@@ -1,0 +1,10 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>产物对照</title>
+<nav><a href="?engine=webpack">webpack</a> <a href="?engine=rollup">Rollup</a>
+<a href="?engine=esbuild">esbuild</a> <a href="?engine=rspack">Rspack</a></nav>
+<p id="total">计算中</p>
+<script type="module">
+const selected=new URLSearchParams(location.search).get('engine')||'webpack';
+if(['webpack','rollup','esbuild','rspack'].includes(selected)){
+  await import('./out/'+selected+'/app.js');
+}
+</script></html>

@@ -1,0 +1,33 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>实验书店</title>
+<style>
+body{margin:1rem auto;max-width:38rem;font:18px/1.7 system-ui;padding:0 1rem}
+#offer:not(:empty){background:#ecf5f3;color:#164f4a;height:112px}
+button{font:inherit}
+</style>
+<h1>实验书店</h1>
+<div id="offer"></div>
+<script>
+const offer=document.querySelector('#offer');
+if(new URLSearchParams(location.search).get('reserve')==='1')offer.style.minHeight='112px';
+</script>
+<section>
+  <h2>本周书单</h2>
+  <p>设计一本给初学者的 Web 手册，阅读样章后再决定是否加入清单。</p>
+  <button id="add">加入清单</button><p id="count">0 本</p>
+  <p>序章 · 浏览器如何呈现文本</p>
+  <p>第一章 · 让页面可以交互</p>
+  <p>第二章 · 服务器如何回答</p>
+</section>
+<script src="./node_modules/web-vitals/dist/web-vitals.iife.js"></script>
+<script>
+let total=0;
+document.querySelector('#add').onclick=()=>{
+  document.querySelector('#count').textContent=(++total)+' 本';
+};
+for(const observe of [webVitals.onCLS,webVitals.onLCP,webVitals.onINP]){
+  observe(m=>console.log(m.name,m.value,m.rating),{reportAllChanges:true});
+}
+setTimeout(()=>{offer.textContent='新书预告 · 周五上架'},1100);
+</script></html>

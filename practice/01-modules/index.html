@@ -1,0 +1,12 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>模块对照</title>
+<p id="esm">等待 ES Module</p><p id="amd">等待 AMD</p>
+<script type="module">
+  import {amount} from './amount.mjs';
+  document.querySelector('#esm').textContent='ESM '+amount(1250,3);
+</script>
+<script src="node_modules/requirejs/require.js"></script>
+<script>
+  require(['amount-amd'], function (mod){
+    document.querySelector('#amd').textContent='AMD '+mod.amount(1250,3);
+  });
+</script></html>

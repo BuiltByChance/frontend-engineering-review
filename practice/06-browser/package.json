@@ -1,0 +1,11 @@
+{
+  "name": "study-04-06-browser",
+  "private": true,
+  "scripts": {
+    "test": "cypress run --browser electron",
+    "open": "cypress open"
+  },
+  "devDependencies": {
+    "cypress": "15.21.2"
+  }
+}

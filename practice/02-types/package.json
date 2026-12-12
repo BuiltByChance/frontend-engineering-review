@@ -1,0 +1,17 @@
+{
+  "name": "study-04-02-types",
+  "private": true,
+  "scripts": {
+    "check": "tsc --noEmit",
+    "compile": "tsc",
+    "babel": "babel src --extensions .ts --out-dir out-babel",
+    "test": "npm run check && npm run compile && npm run babel && node out-ts/main.js && node out-babel/main.js"
+  },
+  "devDependencies": {
+    "@babel/cli": "7.29.17",
+    "@babel/core": "7.29.19",
+    "@babel/preset-env": "7.29.17",
+    "@babel/preset-typescript": "7.29.17",
+    "typescript": "5.9.3"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "study-04-01-modules",
+  "private": true,
+  "scripts": {
+    "test": "node run.mjs && node run.cjs"
+  },
+  "devDependencies": {
+    "requirejs": "2.3.8"
+  }
+}

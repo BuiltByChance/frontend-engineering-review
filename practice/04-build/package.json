@@ -1,0 +1,21 @@
+{
+  "name": "study-04-04-build",
+  "private": true,
+  "scripts": {
+    "webpack": "webpack --config webpack.config.cjs",
+    "vite": "vite build --outDir out/vite",
+    "rollup": "rollup src/main.js --file out/rollup/app.js --format es",
+    "esbuild": "esbuild src/main.js --bundle --minify --format=esm --outfile=out/esbuild/app.js",
+    "rspack": "rspack build --config rspack.config.cjs",
+    "build": "npm run webpack && npm run vite && npm run rollup && npm run esbuild && npm run rspack"
+  },
+  "devDependencies": {
+    "@rspack/cli": "1.7.12",
+    "@rspack/core": "1.7.12",
+    "esbuild": "0.27.7",
+    "rollup": "4.70.2",
+    "vite": "7.3.8",
+    "webpack": "5.113.0",
+    "webpack-cli": "6.0.1"
+  }
+}
