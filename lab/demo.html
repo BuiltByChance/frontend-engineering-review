@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>购物车更新实验 · 一份状态，两种渲染策略</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f6f5f0;
+      --ink: #1a2826;
+      --muted: #52615f;
+      --line: #d9dfdb;
+      --jade: #00634e;
+      --mint: #d8f4e7;
+      --rust: #853914;
+      --peach: #ffe2cb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 16px/1.65 system-ui, "Microsoft YaHei", sans-serif;
+      font-variant-numeric: tabular-nums;
+    }
+    main { max-width: 1110px; margin: auto; padding: 42px 28px; }
+    header, .row, .product, .stepper, .summary, .foot, .meter {
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    }
+    h1, h2, p, dl, dd, ol { margin: 0; }
+    h1 { margin: 6px 0 8px; font-size: clamp(28px, 4vw, 44px); letter-spacing: -.04em; line-height: 1.25; }
+    h2 { font-size: 19px; line-height: 1.45; }
+    .kicker { color: var(--jade); font-size: 12px; letter-spacing: .13em; font-weight: 750; }
+    .muted, small { color: var(--muted); font-size: 14px; }
+    button {
+      flex-shrink: 0; cursor: pointer; border: 1px solid #b7c3be; color: var(--ink);
+      background: white; padding: 9px 14px; font: inherit; font-size: 14px;
+      font-weight: 600; border-radius: 9px; min-height: 44px;
+    }
+    button:hover:enabled { background: #e6efeb; border-color: var(--jade); }
+    button:focus-visible { outline: 3px solid #195cb2; outline-offset: 3px; }
+    button:disabled { cursor: default; color: #89928e; background: #f2f3f1; }
+    .board { display: grid; grid-template-columns: 32fr 34fr 34fr; gap: 16px; margin: 25px 0 14px; }
+    .card {
+      background: white; border: 1px solid var(--line); border-radius: 16px;
+      padding: 22px; display: flex; flex-direction: column; min-width: 0;
+    }
+    .label { font-size: 12px; font-weight: 700; margin-bottom: 6px; letter-spacing: .03em; }
+    .product { padding: 15px 0; border-top: 1px solid var(--line); }
+    .product:first-of-type { margin-top: 16px; }
+    .product small { display: block; }
+    .stepper { gap: 6px; }
+    .stepper button { width: 44px; padding: 0; font-size: 21px; font-weight: 500; }
+    .stepper strong { min-width: 24px; text-align: center; font-size: 18px; }
+    #swap { margin-top: auto; background: var(--jade); color: white; border-color: transparent; }
+    #swap:hover:enabled { background: #004939; }
+    #swap:disabled { background: #e8eeeb; color: #64736f; }
+    #repeat { margin-top: 8px; }
+    .summary[data-kind="all"] { --tone: var(--rust); --wash: var(--peach); }
+    .summary[data-kind="diff"] { --tone: var(--jade); --wash: var(--mint); }
+    .summary { display: block; border-top: 4px solid var(--tone); padding-top: 19px; }
+    .summary .label, .summary .count { color: var(--tone); }
+    .summary .muted { margin: 4px 0 15px; }
+    .summary .row { padding: 10px 0; border-top: 1px solid var(--line); }
+    dt { color: var(--muted); font-size: 14px; }
+    dd { text-align: right; }
+    dd strong { display: block; font-size: 20px; line-height: 1.4; }
+    dd span { display: inline-block; padding: 1px 6px; font-size: 12px; border-radius: 5px; color: var(--muted); }
+    dd .written { background: var(--wash); color: var(--tone); font-weight: 650; }
+    .meter { border-top: 1px solid var(--line); padding-top: 11px; }
+    .count { font-size: 27px; font-weight: 750; }
+    .report { background: #172f2a; color: #f2fbf7; border-radius: 12px; padding: 15px 21px; font-size: 15px; }
+    .report b { color: #95e6c8; display: inline-block; margin-right: 10px; }
+    .foot { align-items: baseline; flex-wrap: wrap; margin: 24px 0 8px; }
+    #history { padding: 0; list-style: none; }
+    #history li { border-top: 1px solid var(--line); padding: 10px 2px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 4px 20px; font-size: 14px; }
+    .note { border-top: 1px solid var(--line); padding-top: 12px; margin-top: 12px; }
+    @media (max-width: 930px) {
+      .board { grid-template-columns: 1fr 1fr; }
+      #cart { grid-column: 1 / -1; }
+      main { padding: 28px 18px; }
+    }
+    @media (max-width: 650px) {
+      .board { grid-template-columns: 1fr; }
+      header { align-items: flex-start; flex-wrap: wrap; }
+      .card { padding: 17px; }
+      .summary .row { padding: 7px 0; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <p class="kicker">前端实验室 / 组件与状态</p>
+        <h1>一次点击，改了几处文字？</h1>
+        <p class="muted">试着把一本换成一支笔。先猜猜，总件数、金额和包邮提示中，哪一项会保持不变？</p>
+      </div>
+      <button type="button" id="reset">重置实验</button>
+    </header>
+    <div class="board" id="board">
+      <section class="card" id="cart" aria-labelledby="cart-title">
+        <p class="label">输入 · 每种商品 0 至 9 件</p>
+        <h2 id="cart-title">购物车</h2>
+        <div class="product">
+          <div><b>笔记本</b><small>¥15 / 本</small></div>
+          <div class="stepper">
+            <button type="button" id="book-less" aria-label="减少一本笔记本">−</button>
+            <strong id="books">1</strong>
+            <button type="button" id="book-more" aria-label="增加一本笔记本">+</button>
+          </div>
+        </div>
+        <div class="product">
+          <div><b>签字笔</b><small>¥5 / 支</small></div>
+          <div class="stepper">
+            <button type="button" id="pen-less" aria-label="减少一支签字笔">−</button>
+            <strong id="pens">1</strong>
+            <button type="button" id="pen-more" aria-label="增加一支签字笔">+</button>
+          </div>
+        </div>
+        <button type="button" id="swap">一本换一支笔</button>
+        <button type="button" id="repeat">数量不变，再渲染一次</button>
+      </section>
+    </div>
+    <div class="report" role="status" aria-live="polite" aria-atomic="true">
+      <b id="action">初始状态</b><span id="explain">两组显示来自同一份商品数量。初次展示不计入写入次数。</span>
+    </div>
+    <section aria-labelledby="history-title">
+      <div class="foot">
+        <h2 id="history-title">最近五次操作</h2>
+        <span class="muted" id="totals">累计写入 · A 组 0 次 / B 组 0 次</span>
+      </div>
+      <ol id="history"></ol>
+    </section>
+    <p class="muted note">满 ¥50 包邮。只统计每组的三个结果字段对 <code>textContent</code> 的赋值，标签、计数器与记录区不计入。写入次数不能直接换算为浏览器绘制次数或耗时。</p>
+  </main>
+  <template id="summary">
+    <section class="card summary">
+      <p class="label"></p>
+      <h2></h2>
+      <p class="muted"></p>
+      <dl>
+        <div class="row"><dt>总件数</dt><dd><strong></strong><span></span></dd></div>
+        <div class="row"><dt>商品金额</dt><dd><strong></strong><span></span></dd></div>
+        <div class="row"><dt>包邮提示</dt><dd><strong></strong><span></span></dd></div>
+      </dl>
+      <div class="meter"><b>本次写入</b><div><span class="count">0</span> 次</div></div>
+    </section>
+  </template>
+  <script>
+    'use strict';
+    const byId = id => document.getElementById(id);
+    const actions = [
+      ['book-less', '笔记本减一', -1, 0], ['book-more', '笔记本加一', 1, 0],
+      ['pen-less', '签字笔减一', 0, -1], ['pen-more', '签字笔加一', 0, 1],
+      ['swap', '一本换一支笔', -1, 1], ['repeat', '重复渲染', 0, 0]
+    ];
+
+    // 购物车只保存数量。两组共享同一个派生函数。
+    let cart;
+    function derive({ books, pens }) {
+      const amount = 15 * books + 5 * pens;
+      return [String(books + pens) + ' 件', '¥' + amount,
+        amount >= 50 ? '已包邮' : '还差 ¥' + (50 - amount)];
+    }
+
+    // 每个实例保留自己的 DOM 引用。B 组先比较可见文字再决定是否赋值。
+    function createSummary(kind, label, title, description) {
+      const el = byId('summary').content.firstElementChild.cloneNode(true);
+      el.dataset.kind = kind;
+      el.setAttribute('aria-label', label + title);
+      el.querySelector('.label').textContent = label;
+      el.querySelector('h2').textContent = title;
+      el.querySelector('.muted').textContent = description;
+      const fields = Array.from(el.querySelectorAll('dd strong'));
+      byId('board').append(el);
+      return function render(values, initial) {
+        let writes = 0;
+        fields.forEach((field, i) => {
+          const changed = field.textContent !== values[i];
+          const assign = initial || kind === 'all' || changed;
+          if (assign) {
+            field.textContent = values[i];
+            if (!initial) writes += 1;
+          }
+          const tag = field.nextElementSibling;
+          tag.classList.toggle('written', assign && !initial);
+          tag.textContent = initial ? '初始值' : changed ? '值已更新' : assign ? '同值重写' : '未写入';
+        });
+        el.querySelector('.count').textContent = writes;
+        return writes;
+      };
+    }
+    const renderAll = createSummary('all', 'A 组', '每次都写入', '把三个结果逐项写进页面。');
+    const renderDiff = createSummary('diff', 'B 组', '只写变化的值', '先比较文字，跳过相同的结果。');
+    let step, totalA, totalB;
+    function allowed(books, pens) {
+      return books >= 0 && books <= 9 && pens >= 0 && pens <= 9;
+    }
+    function update(action, initial = false) {
+      byId('books').textContent = cart.books;
+      byId('pens').textContent = cart.pens;
+      for (const [id, , db, dp] of actions) {
+        byId(id).disabled = !allowed(cart.books + db, cart.pens + dp);
+      }
+      const values = derive(cart);
+      const a = renderAll(values, initial);
+      const b = renderDiff(values, initial);
+      totalA += a;
+      totalB += b;
+      byId('totals').textContent = '累计写入 · A 组 ' + totalA + ' 次 / B 组 ' + totalB + ' 次';
+      byId('action').textContent = action;
+      if (initial) {
+        byId('explain').textContent = '两组显示来自同一份商品数量。初次展示不计入写入次数。';
+        return;
+      }
+      const reason = ['三项都相同，B 组跳过全部写入。', '只有一项结果改变。', '有一项结果相同，B 组跳过了它。', '三项都改变，两种策略的写入次数相同。'];
+      byId('explain').textContent = values.join('，') + '。A 组写入 ' + a + ' 次，B 组写入 ' + b + ' 次。' + reason[b];
+      const entry = document.createElement('li');
+      const text = document.createElement('span');
+      text.textContent = '#' + (++step) + '　' + action + '　·　' + values.join('　');
+      const count = document.createElement('b');
+      count.textContent = 'A 组 ' + a + ' 次 / B 组 ' + b + ' 次';
+      entry.append(text, count);
+      const list = byId('history');
+      list.prepend(entry);
+      if (list.children.length > 5) list.lastElementChild.remove();
+    }
+    function reset() {
+      cart = { books: 1, pens: 1 };
+      step = totalA = totalB = 0;
+      byId('history').replaceChildren();
+      update('初始状态', true);
+    }
+    for (const [id, label, db, dp] of actions) {
+      byId(id).addEventListener('click', () => {
+        const books = cart.books + db;
+        const pens = cart.pens + dp;
+        if (!allowed(books, pens)) return;
+        cart = { books, pens };
+        update(label);
+      });
+    }
+    byId('reset').addEventListener('click', reset);
+    reset();
+  </script>
+</body>
+</html>
