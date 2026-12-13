@@ -4,9 +4,9 @@
 
 **准备**　建议 Node.js 24、npm、Python 3 与 Chrome。首次安装各章依赖需要网络。Bun、Deno、Yarn 和 pnpm 只在对应对照实验用到。每章使用自己的 package.json，先进入具体目录，再执行相应安装命令。
 
-[下载源码与笔记 ZIP](https://github.com/BuiltByChance/frontend-engineering-review/archive/refs/heads/main.zip)　·　[按词查找](practice/index.md)　·　[闭卷自测](practice/quiz.md)　·　[离线阅读](https://github.com/BuiltByChance/frontend-engineering-review/raw/refs/heads/main/workshop.html)　·　[18 个专题总目录](https://github.com/BuiltByChance/web-protocols-review/blob/main/WORKSHOPS.md)
+[下载源码与笔记 ZIP](https://github.com/BuiltByChance/frontend-engineering-review/archive/refs/heads/main.zip)　·　[首次运行指南](https://github.com/BuiltByChance/web-protocols-review/blob/main/GETTING_STARTED.md)　·　[按词查找](practice/index.md)　·　[闭卷自测](practice/quiz.md)　·　[离线阅读](https://github.com/BuiltByChance/frontend-engineering-review/raw/refs/heads/main/workshop.html)　·　[18 个专题总目录](https://github.com/BuiltByChance/web-protocols-review/blob/main/WORKSHOPS.md)
 
-**9 章 · 35 个条目 · 35 道分项练习与对应解法 · 1 项综合验收**
+**9 章 · 35 个条目 · 35 道分项练习与对应解法 · 1 道改错挑战 · 1 项综合验收**
 
 ## 第一次动手
 
@@ -15,6 +15,12 @@
 `node run.mjs`，再执行 `node run.cjs`
 
 **通过条件**　两种模块都得到 3750 分。
+
+## 改错挑战
+
+**[类型检查通过了，为什么结算页还能买三点五本](practice/challenge/README.md)**　为整数分报价函数补充运行时边界，用同一组测试验证错误分类和金额格式。
+
+在 `practice/challenge` 中先运行检查，观察失败再改代码。初始版本故意保留问题。Node.js 24。已验证初始实现触发失败，参考实现通过同一套 5 项检查。
 
 ## 从模块源码做出可检查、可测试、可测量的生产包
 
