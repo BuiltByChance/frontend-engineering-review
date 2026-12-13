@@ -115,6 +115,25 @@ number 包括小数和负数，也不能独自表达与另两个字段的关系�
 
 [TypeScript 常用类型](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html)　·　[控制流程与类型谓词](https://www.typescriptlang.org/docs/handbook/2/narrowing.html)　·　[noEmit](https://www.typescriptlang.org/tsconfig/noEmit.html)
 
+## 换个情况，自己判断
+
+把真实接口返回的 unknown 直接断言成 Book 后，编译器不再提示。能保证 book.title 是字符串吗？
+
+- **A**　能，因为 as 会把所有属性自动转成声明的类型
+- **B**　能，因为服务器会读取客户端的 TypeScript 类型
+- **C**　不能，仍需在运行时检查 title 的实际类型
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 C。** 类型断言告诉检查器你怎样看待值，实际网络内容没有因此改变。
+
+**如果你选了 A**　转成 JavaScript 时这层类型语法会被移除，不会替你执行校验或转换。
+
+**如果你选了 B**　普通 HTTP 请求没有把本地类型声明交给服务用于核对。
+
+</details>
+
 ---
 
 **继续动手**　[给订单金额加上静态检查和运行时边界](../practice/02-types/README.md)　·　[独立完成一道变式](../practice/02-types/README.md#try-f0110)

@@ -88,6 +88,25 @@ server.listen(8340, '127.0.0.1', () => console.log('本机 8340 已就绪'));
 
 [Node 文件 API](https://nodejs.org/api/fs.html)　·　[Node HTTP 服务器](https://nodejs.org/api/http.html)　·　[程序启动参数](https://nodejs.org/api/process.html#processargv)
 
+## 换个情况，自己判断
+
+用户在父目录执行 node tools/read.mjs。脚本用 fs.readFile("./books.json")，想读 tools 里面的同名文件却找不到。先查哪里？
+
+- **A**　把读取改成同步调用就会自动找到
+- **B**　当前工作目录与文件所在目录是否不同
+- **C**　把文件扩展名一律改为 .js
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 B。** 字符串相对路径通常从进程工作目录解释。若资源跟模块放在一起，可按模块地址建立明确路径。
+
+**如果你选了 A**　改变等待方式不会自动改变路径参照点。
+
+**如果你选了 C**　文件缺失是定位问题，改后缀不说明原来的相对位置。
+
+</details>
+
 ---
 
 **继续动手**　[把同一段逻辑交给三个运行时与三种模块系统](../practice/01-modules/README.md)　·　[独立完成一道变式](../practice/01-modules/README.md#try-f0107)

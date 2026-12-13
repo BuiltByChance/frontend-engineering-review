@@ -53,6 +53,25 @@ module.exports = {
 
 [webpack 的入口](https://webpack.js.org/concepts/entry-points/)　·　[输出路径](https://webpack.js.org/concepts/output/)　·　[插件](https://webpack.js.org/concepts/plugins/)
 
+## 换个情况，自己判断
+
+webpack 从 main.js 进入，它静态导入 amount.js。旁边的 old.js 从没被任何入口引用，工程没有额外复制步骤。old.js 会自动因为在同一目录就进包吗？
+
+- **A**　通常不会，构建器没有引用它的线索
+- **B**　会，因为 old.js 的扩展名是 .js
+- **C**　会，因为所有同级文件都必须打包
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 A。** 构建从入口追踪依赖。仅仅位于同一个目录不能让文件自动成为依赖图的一部分。
+
+**如果你选了 B**　文件类型影响怎样处理它，但不保证它先被纳入构建。
+
+**如果你选了 C**　按目录全部收集是另一种处理规则，这份配置使用入口和依赖关系。
+
+</details>
+
 ---
 
 **继续动手**　[五种构建工具，共用一个验收页面](../practice/04-build/README.md)　·　[独立完成一道变式](../practice/04-build/README.md#try-f0208)

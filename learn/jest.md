@@ -65,6 +65,25 @@ test('等到价格再结算', async () => {
 
 [Jest 常用断言](https://jestjs.io/docs/using-matchers)　·　[参数化测试](https://jestjs.io/docs/api#testeachtablename-fn-timeout)
 
+## 换个情况，自己判断
+
+规则是满 50 减 5。只测总额 30 和 60 都通过。想查出代码误用了 &gt; 来代替 &gt;=，最该加哪个 Jest 用例？
+
+- **A**　小计 51，应付 46
+- **B**　小计 49，应付 49
+- **C**　小计正好 50，应付 45
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 C。** 这个值让两种比较的结果不同，能专门捕获边界写错的情况。
+
+**如果你选了 A**　大于阈值时两种写法都会打折，也发现不了这个错误。
+
+**如果你选了 B**　小于阈值时两个比较都为假，发现不了等号的遗漏。
+
+</details>
+
 ---
 
 **继续动手**　[让四类检查各自发现一个问题](../practice/05-check/README.md)　·　[独立完成一道变式](../practice/05-check/README.md#try-f0602)

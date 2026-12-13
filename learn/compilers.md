@@ -59,6 +59,25 @@ function cut(discount) {
 
 [TypeScript 编译与输出的基本概念](https://www.typescriptlang.org/docs/handbook/2/basic-types.html)
 
+## 换个情况，自己判断
+
+工具接收含类型注解的 .ts 文件，输出没有类型注解、可以继续交给其他工具的 .js 文件。只观察这次输入和输出，证明了什么？
+
+- **A**　已把一种源代码表示转换成另一种
+- **B**　已经把所有依赖合成了一个文件
+- **C**　应用的所有业务计算已通过测试
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 A。** 这是源到源的转换。是否做类型检查、打包或执行，要另看工具实际启用的功能。
+
+**如果你选了 B**　即使只有一个输出，它里面仍可能保留 import，不能由后缀判断打包结果。
+
+**如果你选了 C**　产生 JavaScript 没有提供任何真实输入与预期输出的比较。
+
+</details>
+
 ---
 
 **继续动手**　[给订单金额加上静态检查和运行时边界](../practice/02-types/README.md)　·　[独立完成一道变式](../practice/02-types/README.md#try-f0205)

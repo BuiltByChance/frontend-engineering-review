@@ -55,6 +55,25 @@ require 取得 React，函数参数从传入对象取 left，未提供时默认�
 
 [Styleguidist 配置说明](https://react-styleguidist.js.org/docs/configuration/)
 
+## 换个情况，自己判断
+
+React Styleguidist 的组件示例来自旁边的 Markdown。把说明中的示例属性从可用改为禁用后，最应该检查哪里？
+
+- **A**　数据库里是否新增了一个按钮记录
+- **B**　项目里所有真实按钮是否都被自动禁用
+- **C**　预览是否按新属性渲染，并与文字说明相符
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 C。** 示例既是文档的一部分，也可以展示组件如何使用。它的变化不等于修改了组件默认实现。
+
+**如果你选了 A**　展示文档和业务存储没有这种自动关联。
+
+**如果你选了 B**　示例只影响那一次预览传入的属性，不会改写所有使用者。
+
+</details>
+
 ---
 
 **继续动手**　[维护 Markdown 与组件并排的 Styleguidist 手册](../practice/08-styleguide/README.md)　·　[独立完成一道变式](../practice/08-styleguide/README.md#try-f0610)

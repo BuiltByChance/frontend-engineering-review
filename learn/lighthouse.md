@@ -60,6 +60,25 @@ fs 是 Node 的文件模块。readFileSync 读取报告的文字，JSON.parse �
 
 [Lighthouse 性能评分如何计算](https://developer.chrome.com/docs/lighthouse/performance/performance-scoring)
 
+## 换个情况，自己判断
+
+两轮 Lighthouse 分数一高一低。第一轮是冷缓存慢网，第二轮是热缓存快网。能否只把差异归功于新代码？
+
+- **A**　能，只要把最高那次留作结果
+- **B**　能，分数已经是所有真实用户的平均值
+- **C**　不能，应控制条件再多测几轮
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 C。** 缓存、设备和网络会影响测量。先让对照条件一致，才能判断哪些变化和代码有关。
+
+**如果你选了 A**　只挑最好的一次会忽略波动，也没有消除这两次环境的差异。
+
+**如果你选了 B**　这是给定环境中的实验数据，不能替代真实访问分布。
+
+</details>
+
 ---
 
 **继续动手**　[用一处可观察的布局偏移练习性能优化](../practice/09-performance/README.md)　·　[独立完成一道变式](../practice/09-performance/README.md#try-f0702)

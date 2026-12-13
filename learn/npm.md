@@ -52,6 +52,25 @@ ci 要求已有合适的锁文件，清单和锁信息不一致时会失败，�
 
 [npm install](https://docs.npmjs.com/cli/v11/commands/npm-install)　·　[查看依赖树](https://docs.npmjs.com/cli/v11/commands/npm-ls)
 
+## 换个情况，自己判断
+
+只改了 package.json，把允许版本范围改到不再包含锁定版本。此时 npm ci 为什么可能直接退出？
+
+- **A**　清单和锁文件不相符，需要检查并更新锁文件
+- **B**　只要重新启动编辑器就能使两个文件一致
+- **C**　ci 必须静默挑最新版本再改锁文件
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 A。** ci 要按已有锁文件执行可复现安装。依赖范围不相容时应回到变更步骤处理。
+
+**如果你选了 B**　编辑器重启不会自动消除声明范围和实际锁定值的差异。
+
+**如果你选了 C**　它的用途是按已有约定重新安装，选择并写回新版本属于另一种工作。
+
+</details>
+
 ---
 
 **继续动手**　[用 npm、Yarn 和 pnpm 重建同一棵依赖树](../practice/03-packages/README.md)　·　[独立完成一道变式](../practice/03-packages/README.md#try-f0202)

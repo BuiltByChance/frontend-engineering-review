@@ -64,6 +64,25 @@ r 有两种可能。成功对象里有 cents，失败对象里只有 reason。�
 
 [TypeScript 预设](https://babeljs.io/docs/babel-preset-typescript)　·　[目标环境预设](https://babeljs.io/docs/babel-preset-env)
 
+## 换个情况，自己判断
+
+Babel 只启用了处理 TypeScript 语法的预设。源代码写 const n: number = "2"，转换后还会出现怎样的情况？
+
+- **A**　一定在这个类型错误处停止转换
+- **B**　生成 const n = "2"
+- **C**　必定生成 const n = 2
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 B。** 去掉类型标注不会把文字转换成数字。想发现这类不相符，还要单独做类型检查。
+
+**如果你选了 A**　专门移除类型语法的转换过程一般不承担完整的 TypeScript 类型检查。
+
+**如果你选了 C**　Babel 不会仅因为这个标注就替业务代码增加运行时数据转换。
+
+</details>
+
 ---
 
 **继续动手**　[给订单金额加上静态检查和运行时边界](../practice/02-types/README.md)　·　[独立完成一道变式](../practice/02-types/README.md#try-f0206)

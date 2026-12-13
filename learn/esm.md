@@ -84,6 +84,25 @@ console.log(quantity, saved);
 
 </details>
 
+## 换个情况，自己判断
+
+模块只写 export function fee() {}。另一文件想在本地叫它 total，应该怎样导入？
+
+- **A**　import { total } from "./fee.mjs"
+- **B**　import { fee as total } from "./fee.mjs"
+- **C**　import fee from "./fee.mjs"
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 B。** 左侧 fee 必须是模块公开的名字，as 后的 total 只在这个文件中使用。
+
+**如果你选了 A**　这种写法要去找名为 total 的导出，原文件没有提供。
+
+**如果你选了 C**　没有花括号一般在请求默认导出，题目只提供了一个命名导出。
+
+</details>
+
 ---
 
 **继续动手**　[把同一段逻辑交给三个运行时与三种模块系统](../practice/01-modules/README.md)　·　[独立完成一道变式](../practice/01-modules/README.md#try-f0103)

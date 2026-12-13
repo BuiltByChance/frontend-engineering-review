@@ -77,6 +77,25 @@ Ready 和 Pending 都没有覆盖 count，所以会收到 5。Pending 仍显示�
 
 [Storybook 的 args 规则](https://storybook.js.org/docs/writing-stories/args)
 
+## 换个情况，自己判断
+
+点击后按钮只有很短时间显示“提交中”。评审想反复看这个状态，不依赖真正的慢网络。Storybook 里适合怎样做？
+
+- **A**　用单独的故事把组件输入固定为提交中
+- **B**　把正式服务的响应永久改慢
+- **C**　每次演示都手工争取在请求结束前截图
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 A。** 把稍纵即逝的状态变成可重复打开的样例，还能控制与其他状态的差异。
+
+**如果你选了 B**　组件展示可以用确定的输入完成，没有必要让真实业务承担额外延迟。
+
+**如果你选了 C**　时机不稳定，还不能在截图上验证按钮能否响应点击。
+
+</details>
+
 ---
 
 **继续动手**　[用 Storybook 固定容易漏掉的界面状态](../practice/07-stories/README.md)　·　[独立完成一道变式](../practice/07-stories/README.md#try-f0609)

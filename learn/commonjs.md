@@ -59,6 +59,25 @@ CommonJS 的 require 调用出现在代码执行路径里。这里加载本地 C
 
 </details>
 
+## 换个情况，自己判断
+
+CommonJS 文件结尾只有 exports = { fee }，没有其他导出赋值。通常 require 这个文件后为什么拿不到 fee？
+
+- **A**　函数只能直接导出，不能当对象属性
+- **B**　require 会过滤掉导出的函数属性
+- **C**　只改了 exports 的指向
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 C。** 起初 exports 和 module.exports 引用同一对象。这里只给前者重新赋了值。可改成 exports.fee = fee 或直接设置 module.exports。
+
+**如果你选了 A**　JavaScript 的对象属性完全可以保存一个函数。
+
+**如果你选了 B**　require 读取的是模块实际导出的值，本例没把新对象交给正确位置。
+
+</details>
+
 ---
 
 **继续动手**　[把同一段逻辑交给三个运行时与三种模块系统](../practice/01-modules/README.md)　·　[独立完成一道变式](../practice/01-modules/README.md#try-f0104)

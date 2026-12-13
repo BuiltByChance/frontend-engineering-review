@@ -51,6 +51,25 @@ yarn.lock 记录解析结果，.pnp.cjs 则参与运行时定位。缓存中可�
 
 [现代 Yarn 安装与 immutable](https://yarnpkg.com/cli/install)　·　[Classic 的安装参数](https://classic.yarnpkg.com/lang/en/docs/cli/install/)
 
+## 换个情况，自己判断
+
+Yarn 4 项目确认 nodeLinker 为 pnp，yarn install 成功。根目录没有 node&#95;modules，下一步怎么判断依赖能否用？
+
+- **A**　检查 .pnp.cjs，并用项目的 Yarn 环境运行现有脚本
+- **B**　手工创建一个空 node&#95;modules 就能恢复全部模块
+- **C**　马上判定没有下载过任何依赖
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 A。** PnP 用映射帮助定位包。实际能否加载，应在对应运行方式下验证。
+
+**如果你选了 B**　空目录不含包内容，也没有提供原来的解析映射。
+
+**如果你选了 C**　PnP 可以不构造传统的项目依赖目录，包可能在缓存等位置。
+
+</details>
+
 ---
 
 **继续动手**　[用 npm、Yarn 和 pnpm 重建同一棵依赖树](../practice/03-packages/README.md)　·　[独立完成一道变式](../practice/03-packages/README.md#try-f0203)

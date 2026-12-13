@@ -54,6 +54,25 @@ console.log(addOne('3'));
 
 [esbuild 的打包、压缩和输出选项](https://esbuild.github.io/api/)
 
+## 换个情况，自己判断
+
+esbuild 转换之后，文件里仍保留 import "./fee.js"。如果想让工具继续解析并合入这个本地依赖，应先检查哪个选项？
+
+- **A**　是否把输出文件改名为 all.js
+- **B**　是否只启用了 minify
+- **C**　bundle 和外部依赖设置
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 C。** 转换单个文件和跨文件跟踪依赖是不同任务。开启打包后再看最终产物。
+
+**如果你选了 A**　文件名是给人的线索，没有决定工具要处理哪些依赖。
+
+**如果你选了 B**　压缩改变代码大小和外观，本身不要求将其他模块收进来。
+
+</details>
+
 ---
 
 **继续动手**　[五种构建工具，共用一个验收页面](../practice/04-build/README.md)　·　[独立完成一道变式](../practice/04-build/README.md#try-f0211)

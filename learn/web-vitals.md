@@ -56,6 +56,25 @@ LCP 与 CLS 在良好范围，INP 超出。先找高延迟交互，分辨是输�
 
 [INP 的交互选择](https://web.dev/articles/inp)　·　[CLS 的分组规则](https://web.dev/articles/cls)　·　[LCP 的候选内容](https://web.dev/articles/lcp)　·　[web-vitals 库](https://github.com/GoogleChrome/web-vitals)
 
+## 换个情况，自己判断
+
+页面主要内容很快就出现，布局也稳定。用户按按钮后约半秒才看到反馈。三个核心指标中先关注哪一个？
+
+- **A**　CLS，因为 0.5 秒就是 0.5 分
+- **B**　LCP，因为它等于所有按钮点击时间
+- **C**　INP，进一步看输入排队、处理和下一次绘制
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 C。** 它关注交互后多久获得下一次画面反馈。单次点击可用于追查原因，整页指标还要综合合格交互。
+
+**如果你选了 A**　CLS 衡量意外的布局偏移，分数没有秒这个单位。
+
+**如果你选了 B**　LCP 关注较大内容元素的绘制时机，回答的是加载阶段的另一类问题。
+
+</details>
+
 ---
 
 **继续动手**　[用一处可观察的布局偏移练习性能优化](../practice/09-performance/README.md)　·　[独立完成一道变式](../practice/09-performance/README.md#try-f0703)

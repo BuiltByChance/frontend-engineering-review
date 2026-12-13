@@ -71,6 +71,25 @@ getBoundingClientRect 读出元素相对当前浏览器视口的位置。top 是
 
 [浏览器中元素位置的读取](https://developer.mozilla.org/en-US/docs/Web/API/Element/getBoundingClientRect)　·　[改善布局偏移](https://web.dev/articles/optimize-cls)
 
+## 换个情况，自己判断
+
+页面初次显示后，封面图片到达，下面的购买按钮突然向下移动。应首先试哪一个变化？
+
+- **A**　只把按钮的点击函数改成箭头函数
+- **B**　只给商品名称加粗
+- **C**　先给封面留出空间再测
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 C。** 占位正确能让后续内容不必因为图片尺寸刚刚确定而重新挪动。
+
+**如果你选了 A**　这次问题发生在图片布局改变时，函数写法不会给图片预留高度。
+
+**如果你选了 B**　字重可能改变其他布局，不能直接解决封面没有预留尺寸的问题。
+
+</details>
+
 ---
 
 **继续动手**　[用一处可观察的布局偏移练习性能优化](../practice/09-performance/README.md)　·　[独立完成一道变式](../practice/09-performance/README.md#try-f0701)

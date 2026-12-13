@@ -56,6 +56,25 @@ define 的第一项 `[]` 表示这个模块本身没有更多要先加载的依�
 
 [RequireJS 对依赖数组、模块名和加载路径的说明](https://requirejs.org/docs/api.html)
 
+## 换个情况，自己判断
+
+AMD 模块列出依赖 &#91;"price", "format"&#93;，工厂函数参数依次叫 (a, b)。format 下载更早完成，b 指谁？
+
+- **A**　无法预测，总由网络快慢决定
+- **B**　price
+- **C**　format
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 C。** 等待依赖就绪后，按照依赖列表的顺序传入工厂函数。到达时间不调换参数位置。
+
+**如果你选了 A**　加载完成时间会影响何时执行，依赖和参数的对应关系由声明确定。
+
+**如果你选了 B**　price 是排列在第一个位置的依赖，对应 a。
+
+</details>
+
 ---
 
 **继续动手**　[把同一段逻辑交给三个运行时与三种模块系统](../practice/01-modules/README.md)　·　[独立完成一道变式](../practice/01-modules/README.md#try-f0105)

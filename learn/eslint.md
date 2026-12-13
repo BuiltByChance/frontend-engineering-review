@@ -61,6 +61,25 @@ if (count == 0) return 0;
 
 [ESLint 平面配置文件](https://eslint.org/docs/latest/use/configure/configuration-files)　·　[eqeqeq 规则](https://eslint.org/docs/latest/rules/eqeqeq)
 
+## 换个情况，自己判断
+
+项目启用了 ESLint 的 eqeqeq 规则。代码 n == 0 被指出，直接换成 n === 0 之前要注意什么？
+
+- **A**　规则通过就等于库存范围已校验
+- **B**　这一定只是空格风格，不会改变运行结果
+- **C**　n 的实际来源与值类型
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 C。** 若 n 来自输入框，文字 "0" 与数字 0 严格比较为假。先确定业务需要的类型，再验证修改。
+
+**如果你选了 A**　一条比较规则不会代替数量上限、下限或空输入验证。
+
+**如果你选了 B**　两种比较对类型转换的处理不同，可能实际改变分支。
+
+</details>
+
 ---
 
 **继续动手**　[让四类检查各自发现一个问题](../practice/05-check/README.md)　·　[独立完成一道变式](../practice/05-check/README.md#try-f0606)
