@@ -8,6 +8,8 @@
 
 ## 前端框架与库（UI Frameworks & Libraries）
 
+**实战讲解**　[05.01　用 React 写出可重置、有库存上限的购物车](https://github.com/BuiltByChance/ui-frameworks-practice/blob/main/practice/01-react/README.md#learn-f0301)　·　[独立练习与参考解法](https://github.com/BuiltByChance/ui-frameworks-practice/blob/main/practice/01-react/README.md#try-f0301)
+
 组件把界面拆成可组合的单元。库可聚焦视图更新，框架还可能为依赖注入、表单与路由等问题提供统一约定。
 
 **例子**　一个商品卡片组件接收价格和名称，点击时向父组件报告商品编号。列表页面复用它来显示多条记录。
@@ -21,6 +23,8 @@
 <a id="term-02"></a>
 
 ## React
+
+**实战讲解**　[05.01　用 React 写出可重置、有库存上限的购物车](https://github.com/BuiltByChance/ui-frameworks-practice/blob/main/practice/01-react/README.md#learn-f0302)　·　[独立练习与参考解法](https://github.com/BuiltByChance/ui-frameworks-practice/blob/main/practice/01-react/README.md#try-f0302)
 
 React 用组件根据输入和状态计算界面。状态更新可以触发重新渲染，提交阶段才把必要的差异反映到 DOM。
 
@@ -36,6 +40,8 @@ React 用组件根据输入和状态计算界面。状态更新可以触发重�
 
 ## Vue.js（Vue）
 
+**实战讲解**　[05.02　用 Vue 3 单文件组件维护同一份清单](https://github.com/BuiltByChance/ui-frameworks-practice/blob/main/practice/02-vue/README.md#learn-f0303)　·　[独立练习与参考解法](https://github.com/BuiltByChance/ui-frameworks-practice/blob/main/practice/02-vue/README.md#try-f0303)
+
 Vue 用响应式数据配合模板描述视图。组件渲染时会追踪读取的响应式值，值变化后框架安排更新相关视图。
 
 **例子**　在脚本里定义 `const count = ref(1)`，执行 `count.value++`，直接在模板中使用的顶层 `count` 会显示 2。
@@ -49,6 +55,8 @@ Vue 用响应式数据配合模板描述视图。组件渲染时会追踪读取�
 <a id="term-04"></a>
 
 ## Angular
+
+**实战讲解**　[05.03　用 Angular 的信号与模板控制流重建购物车](https://github.com/BuiltByChance/ui-frameworks-practice/blob/main/practice/03-angular/README.md#learn-f0304)　·　[独立练习与参考解法](https://github.com/BuiltByChance/ui-frameworks-practice/blob/main/practice/03-angular/README.md#try-f0304)
 
 Angular 将界面组织为组件。信号用函数调用读取当前值，`computed` 会追踪计算过程中实际读取的信号，按需计算派生值。
 
@@ -64,6 +72,8 @@ Angular 将界面组织为组件。信号用函数调用读取当前值，`compu
 
 ## 状态管理（State Management）
 
+**实战讲解**　[05.04　同一个订阅测试，四种状态管理方案](https://github.com/BuiltByChance/ui-frameworks-practice/blob/main/practice/04-state/README.md#learn-f0305)　·　[独立练习与参考解法](https://github.com/BuiltByChance/ui-frameworks-practice/blob/main/practice/04-state/README.md#try-f0305)
+
 状态管理决定谁持有原始数据、谁可以修改、变化后如何通知使用者。共享数据可上移到最近的公共父组件。
 
 **例子**　列表和角标都读取同一份购物车明细，件数由明细求和。删除商品时只改明细，两处显示随之变化。
@@ -77,6 +87,8 @@ Angular 将界面组织为组件。信号用函数调用读取当前值，`compu
 <a id="term-06"></a>
 
 ## Redux
+
+**实战讲解**　[05.04　同一个订阅测试，四种状态管理方案](https://github.com/BuiltByChance/ui-frameworks-practice/blob/main/practice/04-state/README.md#learn-f0306)　·　[独立练习与参考解法](https://github.com/BuiltByChance/ui-frameworks-practice/blob/main/practice/04-state/README.md#try-f0306)
 
 Redux 用 action 描述发生的事件，store 把旧状态和 action 交给 reducer 算出新状态，视图通过选择器读取数据。
 
@@ -92,6 +104,8 @@ Redux 用 action 描述发生的事件，store 把旧状态和 action 交给 red
 
 ## MobX
 
+**实战讲解**　[05.04　同一个订阅测试，四种状态管理方案](https://github.com/BuiltByChance/ui-frameworks-practice/blob/main/practice/04-state/README.md#learn-f0307)　·　[独立练习与参考解法](https://github.com/BuiltByChance/ui-frameworks-practice/blob/main/practice/04-state/README.md#try-f0307)
+
 MobX 让数据可观察，在受追踪的函数同步执行时记录实际读取的属性。属性发生变化后，相应计算或观察者会重新运行。
 
 **例子**　在 `autorun` 内部读取 `cart.total` 会建立关联。如果在外面先复制成一个数字，内部只读该数字，就没有这个关联。
@@ -105,6 +119,8 @@ MobX 让数据可观察，在受追踪的函数同步执行时记录实际读取
 <a id="term-08"></a>
 
 ## Vuex
+
+**实战讲解**　[05.04　同一个订阅测试，四种状态管理方案](https://github.com/BuiltByChance/ui-frameworks-practice/blob/main/practice/04-state/README.md#learn-f0308)　·　[独立练习与参考解法](https://github.com/BuiltByChance/ui-frameworks-practice/blob/main/practice/04-state/README.md#try-f0308)
 
 Vuex 为 Vue 应用集中管理共享状态，用 getter 提取派生值，通过提交 mutation 改变状态，action 可以组织异步流程。
 
@@ -120,6 +136,8 @@ Vuex 为 Vue 应用集中管理共享状态，用 getter 提取派生值，通�
 
 ## Zustand
 
+**实战讲解**　[05.04　同一个订阅测试，四种状态管理方案](https://github.com/BuiltByChance/ui-frameworks-practice/blob/main/practice/04-state/README.md#learn-f0309)　·　[独立练习与参考解法](https://github.com/BuiltByChance/ui-frameworks-practice/blob/main/practice/04-state/README.md#try-f0309)
+
 Zustand 用 store 保存数据和更新方法。React 组件通过选择器订阅需要的状态片段，更新时按所选结果的变化决定是否重新渲染。
 
 **例子**　角标只选取 `state.count`，修改商店里的主题色时，选中的数量没变，就不会因此触发角标更新。
@@ -133,6 +151,8 @@ Zustand 用 store 保存数据和更新方法。React 组件通过选择器订�
 <a id="term-10"></a>
 
 ## 前端国际化（i18n）
+
+**实战讲解**　[05.05　切换语言时保留数量与币种](https://github.com/BuiltByChance/ui-frameworks-practice/blob/main/practice/05-locales/README.md#learn-f0310)　·　[独立练习与参考解法](https://github.com/BuiltByChance/ui-frameworks-practice/blob/main/practice/05-locales/README.md#try-f0310)
 
 国际化把界面语言、地区习惯和业务数据分开。除了翻译文本，日期、货币、数字分组及复数形式也要根据区域处理。
 
@@ -148,6 +168,8 @@ Zustand 用 store 保存数据和更新方法。React 组件通过选择器订�
 
 ## i18next
 
+**实战讲解**　[05.05　切换语言时保留数量与币种](https://github.com/BuiltByChance/ui-frameworks-practice/blob/main/practice/05-locales/README.md#learn-f0311)　·　[独立练习与参考解法](https://github.com/BuiltByChance/ui-frameworks-practice/blob/main/practice/05-locales/README.md#try-f0311)
+
 i18next 用翻译键查找语言资源，并依据语言规则选择复数分支。传入的数量参数需要命名为 `count`。
 
 **例子**　在英语资源中准备 `item_one` 和 `item_other`。调用 `t('item', { count: 2 })` 时会选中后者。
@@ -161,6 +183,8 @@ i18next 用翻译键查找语言资源，并依据语言规则选择复数分支
 <a id="term-12"></a>
 
 ## react-intl（React Intl）
+
+**实战讲解**　[05.05　切换语言时保留数量与币种](https://github.com/BuiltByChance/ui-frameworks-practice/blob/main/practice/05-locales/README.md#learn-f0312)　·　[独立练习与参考解法](https://github.com/BuiltByChance/ui-frameworks-practice/blob/main/practice/05-locales/README.md#try-f0312)
 
 React Intl 属于 FormatJS，借助 `IntlProvider` 传递语言环境和消息表，组件再根据消息标识和变量格式化内容。
 

@@ -6,6 +6,14 @@
 
 **实测**　npm 11、Yarn 4、pnpm 10，各在独立目录安装并执行相同断言
 
+<details>
+<summary>本章文件 · 2 份</summary>
+
+- [check.cjs](check.cjs)
+- [package.json](package.json)
+
+</details>
+
 ## 先弄清三份东西
 
 <a id="learn-f0201"></a>
@@ -15,7 +23,7 @@
 
 **包管理器（Package Manager）**　包管理器解析版本范围，下载依赖，组织直接依赖和传递依赖。清单表达项目接受的版本，锁文件记录一次具体解析结果。
 
-[docs.npmjs.com](https://docs.npmjs.com/cli/v11/configuring-npm/package-lock-json/)
+[docs.npmjs.com](https://docs.npmjs.com/cli/v11/configuring-npm/package-lock-json/)　·　[独立练习](#try-f0201)
 
 </details>
 
@@ -41,7 +49,7 @@ assert.equal(due.toFixed(2),'37.45');
 console.log(due.toFixed(2));
 ```
 
-清单声明需求，锁文件记录解析后的版本与完整性等信息，安装布局让运行时找到这些代码。decimal.js 用字符串接收十进制价格。三种工具最终都要能运行 `node check.cjs` 所代表的脚本并得到 37.45。用各自的 test 命令，而不是假定全局路径上存在库。
+清单声明需求，锁文件记录解析后的版本与完整性等信息，安装布局让运行时找到这些代码。decimal.js 用字符串接收十进制价格。三种工具最终都要能运行 `node check.cjs` 所代表的脚本并得到 37.45。用各自的 test 命令，避免依赖全局路径上恰好存在的库。
 
 ## npm 先更新再冻结
 
@@ -52,7 +60,7 @@ console.log(due.toFixed(2));
 
 **npm（NPM）**　npm 提供命令行工具来安装包、运行脚本和维护依赖。应用项目通常在开发时更新依赖，在持续集成中按锁文件执行干净安装。
 
-[docs.npmjs.com](https://docs.npmjs.com/cli/v11/commands/npm-ci/)
+[docs.npmjs.com](https://docs.npmjs.com/cli/v11/commands/npm-ci/)　·　[独立练习](#try-f0202)
 
 </details>
 
@@ -75,7 +83,7 @@ npm test
 
 **Yarn（yarnpkg）**　Yarn 是包管理器，旧版还提供 `yarnpkg` 命令名。现代 Yarn 的 Plug'n'Play 模式通过加载文件记录包的位置和可见依赖。
 
-[yarnpkg.com](https://yarnpkg.com/features/pnp)　·　[yarnpkg/yarn](https://github.com/yarnpkg/yarn/blob/master/package.json)
+[yarnpkg.com](https://yarnpkg.com/features/pnp)　·　[yarnpkg/yarn](https://github.com/yarnpkg/yarn/blob/master/package.json)　·　[独立练习](#try-f0203)
 
 </details>
 
@@ -98,7 +106,7 @@ yarn node check.cjs
 
 **pnpm**　pnpm 在常用的隔离布局中复用内容寻址存储，通过链接把包文件放入项目，并用符号链接表达包之间的依赖关系。
 
-[pnpm.io](https://pnpm.io/symlinked-node-modules-structure)
+[pnpm.io](https://pnpm.io/symlinked-node-modules-structure)　·　[独立练习](#try-f0204)
 
 </details>
 
@@ -119,11 +127,75 @@ pnpm store path
 <details>
 <summary>核对</summary>
 
-范围只回答版本是否可用。锁文件也可能记录原始请求描述符、根项目的依赖规格和解析关系。某个版本满足新范围，不代表所有包管理器都能在完全不改锁时接受新的清单。应分别记录各工具的实际判定。修复时用所选工具正常安装，再执行冻结安装和测试；不要同时维护三套相互漂移的锁。
+范围只回答版本是否可用。锁文件也可能记录原始请求描述符、根项目的依赖规格和解析关系。某个版本满足新范围，不代表所有包管理器都能在完全不改锁时接受新的清单。应分别记录各工具的实际判定。修复时用所选工具正常安装，再执行冻结安装和测试。不要同时维护三套相互漂移的锁。
 
 </details>
 
 [npm ci](https://docs.npmjs.com/cli/v11/commands/npm-ci) · [Yarn install](https://yarnpkg.com/cli/install) · [Yarn PnP](https://yarnpkg.com/features/pnp) · [pnpm 链接布局](https://pnpm.io/symlinked-node-modules-structure) · [pnpm install](https://pnpm.io/cli/install)
+
+## 分项练习
+
+先合上示例，完成下列改写或推演，再展开核对。每次保留一份能证明结果的记录，例如测试输出、前后对照或时序图。
+
+<a id="try-f0201"></a>
+
+### 包管理器（Package Manager）
+
+为同一项目做三个干净副本，每份只选一种包管理器，列出清单、锁文件与安装产物。
+
+<details>
+<summary>核对做法与结果</summary>
+
+npm、Yarn、pnpm 分别形成 package-lock.json、yarn.lock、pnpm-lock.yaml。记录版本和实际模块加载方式。三者执行 test 都应给出 37.45，不把三套安装结果叠在一个目录。
+
+[回看讲解](#learn-f0201)
+
+</details>
+
+<a id="try-f0202"></a>
+
+### npm（NPM）
+
+安装 decimal.js 后仅改清单的精确版本，不更新锁，运行 npm ci。
+
+<details>
+<summary>核对做法与结果</summary>
+
+核实退出码和版本冲突消息。确认确实要换版本后用 npm install 更新，再审查两份文件，重跑 ci 与 npm test。区分下载失败、版本不兼容和清单不匹配。
+
+[回看讲解](#learn-f0202)
+
+</details>
+
+<a id="try-f0203"></a>
+
+### Yarn（yarnpkg）
+
+Yarn 4 成功安装却没有 node_modules，如何证明 decimal.js 可以被项目读取？
+
+<details>
+<summary>核对做法与结果</summary>
+
+在 PnP 布局查 .pnp.cjs 和 yarn.lock，运行 yarn why decimal.js 以及 yarn node check.cjs。对照未加载 PnP 的 node。遇到 yarnpkg 命令先确认它实际指向的版本。
+
+[回看讲解](#learn-f0203)
+
+</details>
+
+<a id="try-f0204"></a>
+
+### pnpm
+
+画出 pnpm 默认隔离布局中直接依赖和内容存储的位置。在空目录按锁重建。
+
+<details>
+<summary>核对做法与结果</summary>
+
+用 pnpm store path 查内容存储，查看 node_modules/.pnpm 与顶层链接。通过 pnpm why 和 pnpm test 验证声明与解析。冻结安装不应默默改写 pnpm-lock.yaml。
+
+[回看讲解](#learn-f0204)
+
+</details>
 
 ---
 

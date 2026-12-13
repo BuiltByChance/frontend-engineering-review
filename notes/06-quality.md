@@ -8,6 +8,8 @@
 
 ## 前端测试（Frontend Testing）
 
+**实战讲解**　[04.05　让四类检查各自发现一个问题](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/05-check/README.md#learn-f0601)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/05-check/README.md#try-f0601)
+
 测试按目标区分层次。独立函数可检验输入与输出，组件测试关注交互和视图，端到端测试覆盖浏览器中的完整用户流程。
 
 **例子**　分别检查优惠计算、按钮禁用逻辑、从购物车提交到成功页的流程。失败发生在哪一层，可帮助缩小排查范围。
@@ -21,6 +23,8 @@
 <a id="term-02"></a>
 
 ## Jest
+
+**实战讲解**　[04.05　让四类检查各自发现一个问题](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/05-check/README.md#learn-f0602)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/05-check/README.md#try-f0602)
 
 Jest 提供测试运行器、断言和模拟能力。检查异步结果时要把 Promise 返回给测试框架，或者在异步测试函数中等待断言完成。
 
@@ -36,6 +40,8 @@ Jest 提供测试运行器、断言和模拟能力。检查异步结果时要把
 
 ## Mocha
 
+**实战讲解**　[04.05　让四类检查各自发现一个问题](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/05-check/README.md#learn-f0603)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/05-check/README.md#try-f0603)
+
 Mocha 负责组织和执行测试，断言库可自行选择。异步测试可用 `done` 回调、返回 Promise 或使用异步函数表示何时完成。
 
 **例子**　测试旧式回调接口时，成功调用 `done()`，遇到错误调用 `done(err)`。迁移到 Promise 后可直接返回它。
@@ -49,6 +55,8 @@ Mocha 负责组织和执行测试，断言库可自行选择。异步测试可�
 <a id="term-04"></a>
 
 ## Cypress
+
+**实战讲解**　[04.06　用 Cypress 验收浏览器里的真实操作](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/06-browser/README.md#learn-f0604)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/06-browser/README.md#try-f0604)
 
 Cypress 可以在浏览器里驱动应用。相连的查询与断言会在超时范围内重试，适合等待异步界面达到可观察的状态。
 
@@ -64,6 +72,8 @@ Cypress 可以在浏览器里驱动应用。相连的查询与断言会在超时
 
 ## 前端代码质量（Code Quality）
 
+**实战讲解**　[04.05　让四类检查各自发现一个问题](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/05-check/README.md#learn-f0605)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/05-check/README.md#try-f0605)
+
 代码质量检查可以分工。格式化器处理代码排版，静态分析工具检查可疑模式，测试则验证有具体输入的业务行为。
 
 **例子**　一段缩进混乱、引用了未知变量、又算错折扣的代码，可以分别用格式化、静态规则和价格测试发现三类问题。
@@ -77,6 +87,8 @@ Cypress 可以在浏览器里驱动应用。相连的查询与断言会在超时
 <a id="term-06"></a>
 
 ## ESLint
+
+**实战讲解**　[04.05　让四类检查各自发现一个问题](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/05-check/README.md#learn-f0606)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/05-check/README.md#try-f0606)
 
 ESLint 解析源代码并按配置运行规则，可针对不同文件启用插件、设置规则严重程度，对部分问题提供自动修复。
 
@@ -92,6 +104,8 @@ ESLint 解析源代码并按配置运行规则，可针对不同文件启用插�
 
 ## Prettier
 
+**实战讲解**　[04.05　让四类检查各自发现一个问题](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/05-check/README.md#learn-f0607)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/05-check/README.md#try-f0607)
+
 Prettier 解析代码，再按统一规则输出排版，适合减少缩进、换行和引号风格带来的无关改动。
 
 **例子**　在开发环境执行 `prettier --write src` 格式化源文件，在持续集成里执行 `prettier --check src` 检查差异。
@@ -105,6 +119,8 @@ Prettier 解析代码，再按统一规则输出排版，适合减少缩进、�
 <a id="term-08"></a>
 
 ## 前端文档生成（Component Documentation）
+
+**实战讲解**　[04.07　用 Storybook 固定容易漏掉的界面状态](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/07-stories/README.md#learn-f0608)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/07-stories/README.md#try-f0608)
 
 组件文档工具从属性定义、说明和示例中组织可浏览的页面。可执行示例让读者直接观察输入改变后界面如何响应。
 
@@ -120,6 +136,8 @@ Prettier 解析代码，再按统一规则输出排版，适合减少缩进、�
 
 ## Storybook
 
+**实战讲解**　[04.07　用 Storybook 固定容易漏掉的界面状态](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/07-stories/README.md#learn-f0609)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/07-stories/README.md#try-f0609)
+
 Storybook 在隔离环境中展示组件，每个故事描述一种可复现的组件状态。通过 `args` 可以给示例传入一组明确参数。
 
 **例子**　为付款按钮写出空闲、请求中、失败三个故事，评审者无需操作一整套结算流程就能重现某个画面。
@@ -133,6 +151,8 @@ Storybook 在隔离环境中展示组件，每个故事描述一种可复现的�
 <a id="term-10"></a>
 
 ## Styleguidist（React Styleguidist）
+
+**实战讲解**　[04.08　维护 Markdown 与组件并排的 Styleguidist 手册](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/08-styleguide/README.md#learn-f0610)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/08-styleguide/README.md#try-f0610)
 
 React Styleguidist 把组件属性说明、注释和 Markdown 示例组织成风格指南，支持读者直接修改示例中的 React 代码。
 

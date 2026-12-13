@@ -8,6 +8,8 @@
 
 ## 前端性能优化（Web Performance）
 
+**实战讲解**　[04.09　用一处可观察的布局偏移练习性能优化](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/09-performance/README.md#learn-f0701)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/09-performance/README.md#try-f0701)
+
 性能优化要先定位用户在等什么。以首屏大图为例，可以把首字节等待、资源发现延迟、下载时间和下载完成后的渲染延迟分开测量。
 
 **例子**　网络记录显示图片只下载了 0.2 秒，却在脚本执行两秒后才开始请求。让浏览器从初始 HTML 发现图片更值得先试。
@@ -21,6 +23,8 @@
 <a id="term-02"></a>
 
 ## Lighthouse
+
+**实战讲解**　[04.09　用一处可观察的布局偏移练习性能优化](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/09-performance/README.md#learn-f0702)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/09-performance/README.md#try-f0702)
 
 Lighthouse 在指定环境中自动审核性能、可访问性等项目，输出分项结果与改进建议，适合建立可重复的实验室基线。
 
@@ -36,6 +40,8 @@ Lighthouse 在指定环境中自动审核性能、可访问性等项目，输出
 
 ## Web Vitals 与 Core Web Vitals
 
+**实战讲解**　[04.09　用一处可观察的布局偏移练习性能优化](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/09-performance/README.md#learn-f0703)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/09-performance/README.md#try-f0703)
+
 Web Vitals 是度量网页体验的一组指标。核心指标 LCP 反映主要内容呈现速度，INP 反映交互响应，CLS 反映视觉稳定性。
 
 **例子**　按移动端和桌面端分别看第 75 百分位，良好阈值依次为不超过 2.5 秒、200 毫秒和 0.1，CLS 没有时间单位。
@@ -49,6 +55,8 @@ Web Vitals 是度量网页体验的一组指标。核心指标 LCP 反映主要�
 <a id="term-04"></a>
 
 ## 前端监控（Real User Monitoring，RUM）
+
+**实战讲解**　[17.05　浏览器里点一次失败，用请求编号找到同一条服务端日志](https://github.com/BuiltByChance/observability-practice/blob/main/practice/05-browser/README.md#learn-f0704)　·　[独立练习与参考解法](https://github.com/BuiltByChance/observability-practice/blob/main/practice/05-browser/README.md#try-f0704)
 
 前端监控收集异常、性能与请求信息。真实用户监测在实际访问中采样，把指标和页面、版本、设备等维度关联起来。
 
@@ -64,6 +72,8 @@ Web Vitals 是度量网页体验的一组指标。核心指标 LCP 反映主要�
 
 ## Sentry
 
+**实战讲解**　[17.05　浏览器里点一次失败，用请求编号找到同一条服务端日志](https://github.com/BuiltByChance/observability-practice/blob/main/practice/05-browser/README.md#learn-f0705)　·　[独立练习与参考解法](https://github.com/BuiltByChance/observability-practice/blob/main/practice/05-browser/README.md#try-f0705)
+
 Sentry 可采集前端异常并呈现调用栈。Source Map 描述发布脚本与源文件的位置关系，帮助把压缩后的错误还原到可读代码。
 
 **例子**　线上报告指向 `app.js` 第一行某一列。将该次构建对应的映射上传并正确关联后，新事件可定位到原组件中的具体行。
@@ -77,6 +87,8 @@ Sentry 可采集前端异常并呈现调用栈。Source Map 描述发布脚本�
 <a id="term-06"></a>
 
 ## LogRocket
+
+**实战讲解**　[17.06　给 LogRocket 和 New Relic 定义同一个可核对的页面动作](https://github.com/BuiltByChance/observability-practice/blob/main/practice/06-rum/README.md#learn-f0706)　·　[独立练习与参考解法](https://github.com/BuiltByChance/observability-practice/blob/main/practice/06-rum/README.md#try-f0706)
 
 LogRocket 可通过记录 DOM 及其变化重建会话，帮助理解错误发生前后用户进行了哪些操作、界面显示了什么。
 
@@ -92,6 +104,8 @@ LogRocket 可通过记录 DOM 及其变化重建会话，帮助理解错误发�
 
 ## New Relic
 
+**实战讲解**　[17.06　给 LogRocket 和 New Relic 定义同一个可核对的页面动作](https://github.com/BuiltByChance/observability-practice/blob/main/practice/06-rum/README.md#learn-f0707)　·　[独立练习与参考解法](https://github.com/BuiltByChance/observability-practice/blob/main/practice/06-rum/README.md#try-f0707)
+
 New Relic 的浏览器监测通过页面端代理收集加载、交互、异步请求和 JavaScript 错误等信息，便于从整体趋势下钻到具体页面。
 
 **例子**　发现结算页变慢后，先看异步请求耗时是否也升高，再核对客户端处理时间和同一时段的服务端记录。
@@ -105,6 +119,8 @@ New Relic 的浏览器监测通过页面端代理收集加载、交互、异步�
 <a id="term-08"></a>
 
 ## 前端安全（Browser Security）
+
+**实战讲解**　[01.03　同时排查页面策略、跨源读取和离线缓存](https://github.com/BuiltByChance/browser-dom-practice/blob/main/practice/03-offline/README.md#learn-f0708)　·　[独立练习与参考解法](https://github.com/BuiltByChance/browser-dom-practice/blob/main/practice/03-offline/README.md#try-f0708)
 
 浏览器用源隔离不同站点的脚本和数据。常见 HTTP 地址的源由协议、主机名和端口共同决定，路径不影响同源判断。
 
@@ -120,6 +136,8 @@ New Relic 的浏览器监测通过页面端代理收集加载、交互、异步�
 
 ## CSP（Content Security Policy，内容安全策略）
 
+**实战讲解**　[01.03　同时排查页面策略、跨源读取和离线缓存](https://github.com/BuiltByChance/browser-dom-practice/blob/main/practice/03-offline/README.md#learn-f0709)　·　[独立练习与参考解法](https://github.com/BuiltByChance/browser-dom-practice/blob/main/practice/03-offline/README.md#try-f0709)
+
 CSP 由网站向浏览器声明页面允许使用的资源与执行方式。不同指令可以分别约束脚本、图片和由脚本发起的连接。
 
 **例子**　页面设置 `connect-src 'self'` 后，脚本尝试连接另一个源的 API 会受到限制，控制台通常会指出违反的指令。
@@ -133,6 +151,8 @@ CSP 由网站向浏览器声明页面允许使用的资源与执行方式。不�
 <a id="term-10"></a>
 
 ## CORS（Cross-Origin Resource Sharing，跨源资源共享）
+
+**实战讲解**　[01.03　同时排查页面策略、跨源读取和离线缓存](https://github.com/BuiltByChance/browser-dom-practice/blob/main/practice/03-offline/README.md#learn-f0710)　·　[独立练习与参考解法](https://github.com/BuiltByChance/browser-dom-practice/blob/main/practice/03-offline/README.md#try-f0710)
 
 CORS 让服务器通过响应头告知浏览器哪些源能读取响应。某些跨源请求会先发送 `OPTIONS` 预检，确认方法和请求头是否获准。
 

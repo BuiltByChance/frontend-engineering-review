@@ -6,6 +6,15 @@
 
 **实测**　Chrome、Lighthouse 13 与 web-vitals 5 的本地样本。没有线上用户数据
 
+<details>
+<summary>本章文件 · 3 份</summary>
+
+- [compare.cjs](compare.cjs)
+- [index.html](index.html)
+- [package.json](package.json)
+
+</details>
+
 ## 先复现再改
 
 <a id="learn-f0701"></a>
@@ -15,7 +24,7 @@
 
 **前端性能优化（Web Performance）**　性能优化要先定位用户在等什么。以首屏大图为例，可以把首字节等待、资源发现延迟、下载时间和下载完成后的渲染延迟分开测量。
 
-[web.dev](https://web.dev/articles/optimize-lcp)
+[web.dev](https://web.dev/articles/optimize-lcp)　·　[独立练习](#try-f0701)
 
 </details>
 
@@ -70,7 +79,7 @@ setTimeout(()=>{offer.textContent='新书预告 · 周五上架'},1100);
 
 **Lighthouse**　Lighthouse 在指定环境中自动审核性能、可访问性等项目，输出分项结果与改进建议，适合建立可重复的实验室基线。
 
-[Chrome Developers](https://developer.chrome.com/docs/lighthouse/overview/)
+[Chrome Developers](https://developer.chrome.com/docs/lighthouse/overview/)　·　[独立练习](#try-f0702)
 
 </details>
 
@@ -107,7 +116,7 @@ for(const file of ['before.json','after.json']){
 
 **Web Vitals 与 Core Web Vitals**　Web Vitals 是度量网页体验的一组指标。核心指标 LCP 反映主要内容呈现速度，INP 反映交互响应，CLS 反映视觉稳定性。
 
-[web.dev](https://web.dev/articles/vitals)
+[web.dev](https://web.dev/articles/vitals)　·　[独立练习](#try-f0703)
 
 </details>
 
@@ -133,6 +142,55 @@ for(const file of ['before.json','after.json']){
 </details>
 
 [Chrome Lighthouse](https://developer.chrome.com/docs/lighthouse/overview) · [Web Vitals 指标与阈值](https://web.dev/articles/vitals) · [web-vitals 回调](https://github.com/GoogleChrome/web-vitals)
+
+## 分项练习
+
+先合上示例，完成下列改写或推演，再展开核对。每次保留一份能证明结果的记录，例如测试输出、前后对照或时序图。
+
+<a id="try-f0701"></a>
+
+### 前端性能优化（Web Performance）
+
+为延迟出现的预告预留高度。如何判断改动真的减轻了页面跳动？
+
+<details>
+<summary>核对做法与结果</summary>
+
+在相同视口、缓存和网络条件下分别重复采集两组数据。对照布局偏移记录中移动的节点与 CLS。另查 LCP 和交互，不能只靠把内容延后到测量结束。
+
+[回看讲解](#learn-f0701)
+
+</details>
+
+<a id="try-f0702"></a>
+
+### Lighthouse
+
+各导出一次预留空间前后的 Lighthouse JSON，并给比较脚本喂一个错误文件名。
+
+<details>
+<summary>核对做法与结果</summary>
+
+compare.cjs 默认读取 before.json 和 after.json。先解决路径与报告格式，再对照具体 audit 的 numericValue 和单位。使用多轮结果，不能用单个总分推断原因。
+
+[回看讲解](#learn-f0702)
+
+</details>
+
+<a id="try-f0703"></a>
+
+### Web Vitals 与 Core Web Vitals
+
+同时观察 LCP、INP 与 CLS。某次只打开页面没有交互，INP 缺失应如何记录？
+
+<details>
+<summary>核对做法与结果</summary>
+
+无交互样本不能填成零延迟。按页面访问去重，分端汇总第 75 百分位。良好参考线为 LCP 2.5 秒、INP 200 毫秒、CLS 0.1，实验室 TBT 不能代替真实交互数据。
+
+[回看讲解](#learn-f0703)
+
+</details>
 
 ---
 

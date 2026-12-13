@@ -8,6 +8,8 @@
 
 ## 前端动画（Web Animation）
 
+**实战讲解**　[06.04　一次数据变更，三种动效实现](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/04-motion/README.md#learn-f0501)　·　[独立练习与参考解法](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/04-motion/README.md#try-f0501)
+
 动画在一段时间内改变元素的可表现属性，用时长、缓动和起止状态表达变化。应避免每一帧都触发昂贵的布局与绘制。
 
 **例子**　做卡片入场时，优先尝试 `transform` 与 `opacity`，在浏览器性能面板观察是否仍频繁布局或掉帧。
@@ -21,6 +23,8 @@
 <a id="term-02"></a>
 
 ## GSAP
+
+**实战讲解**　[06.04　一次数据变更，三种动效实现](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/04-motion/README.md#learn-f0502)　·　[独立练习与参考解法](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/04-motion/README.md#try-f0502)
 
 GSAP 的时间线把多段补间动画放到同一个时间轴上，可以控制先后、重叠和标签，并对整段序列进行暂停、倒放或跳转。
 
@@ -36,6 +40,8 @@ GSAP 的时间线把多段补间动画放到同一个时间轴上，可以控制
 
 ## Framer Motion（现称 Motion for React）
 
+**实战讲解**　[06.04　一次数据变更，三种动效实现](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/04-motion/README.md#learn-f0503)　·　[独立练习与参考解法](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/04-motion/README.md#try-f0503)
+
 Motion for React 为组件声明进场、更新和离场动画。`AnimatePresence` 根据子元素的移除保留离场节点，直到 `exit` 动画完成。
 
 **例子**　删除一条通知时，给通知组件使用稳定的消息编号作为 `key`，使原通知淡出后再真正移出页面。
@@ -49,6 +55,8 @@ Motion for React 为组件声明进场、更新和离场动画。`AnimatePresenc
 <a id="term-04"></a>
 
 ## Anime.js
+
+**实战讲解**　[06.04　一次数据变更，三种动效实现](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/04-motion/README.md#learn-f0504)　·　[独立练习与参考解法](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/04-motion/README.md#try-f0504)
 
 Anime.js 可以为一组目标分配不同的动画参数。`stagger()` 按目标顺序或空间关系计算错开的数值，适合逐项出现等效果。
 
@@ -64,6 +72,8 @@ Anime.js 可以为一组目标分配不同的动画参数。`stagger()` 按目�
 
 ## 前端图表库（Charting Libraries）
 
+**实战讲解**　[06.05　同一张销量表，分别用 D3、Chart.js 和 ECharts 更新](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/05-charts/README.md#learn-f0505)　·　[独立练习与参考解法](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/05-charts/README.md#try-f0505)
+
 图表库把数据映射为长度、位置、颜色等图形属性，并处理坐标轴和交互。先确定读者要比较什么，再选图形和展示方式。
 
 **例子**　比较三家门店的单量可用共用零基线的条形图，查看每天变化可用按日期排列的折线图。
@@ -77,6 +87,8 @@ Anime.js 可以为一组目标分配不同的动画参数。`stagger()` 按目�
 <a id="term-06"></a>
 
 ## D3.js（D3）
+
+**实战讲解**　[06.05　同一张销量表，分别用 D3、Chart.js 和 ECharts 更新](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/05-charts/README.md#learn-f0506)　·　[独立练习与参考解法](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/05-charts/README.md#try-f0506)
 
 D3 提供选择、数据绑定和比例尺等基础工具。数据连接按键匹配数据与元素，可分别处理新增、更新和移除。
 
@@ -92,6 +104,8 @@ D3 提供选择、数据绑定和比例尺等基础工具。数据连接按键�
 
 ## Chart.js
 
+**实战讲解**　[06.05　同一张销量表，分别用 D3、Chart.js 和 ECharts 更新](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/05-charts/README.md#learn-f0507)　·　[独立练习与参考解法](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/05-charts/README.md#try-f0507)
+
 Chart.js 根据图表类型、标签、数据集和配置在 Canvas 上绘图，适合常见的折线、柱状等统计图。
 
 **例子**　给折线图的标签追加日期，给对应数据集追加当天销量，再调用 `chart.update()`，折线便可延伸到新日期。
@@ -105,6 +119,8 @@ Chart.js 根据图表类型、标签、数据集和配置在 Canvas 上绘图，
 <a id="term-08"></a>
 
 ## ECharts（Apache ECharts）
+
+**实战讲解**　[06.05　同一张销量表，分别用 D3、Chart.js 和 ECharts 更新](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/05-charts/README.md#learn-f0508)　·　[独立练习与参考解法](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/05-charts/README.md#try-f0508)
 
 Apache ECharts 通过选项对象描述坐标轴、系列和交互。用 `setOption` 更新同一图表实例时，可以合并配置并表现数据变化。
 

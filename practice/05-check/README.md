@@ -6,6 +6,17 @@
 
 **实测**　ESLint 9、Prettier 3、Jest 30 与 Mocha 11，共 8 个测试用例
 
+<details>
+<summary>本章文件 · 5 份</summary>
+
+- [amount.cjs](amount.cjs)
+- [amount.test.js](amount.test.js)
+- [check.spec.cjs](check.spec.cjs)
+- [eslint.config.mjs](eslint.config.mjs)
+- [package.json](package.json)
+
+</details>
+
 运行 `npm install --ignore-scripts` 和 `npm test`。脚本用 && 串联四步，任一退出码非零会停止。单独调试时用 `npm run lint`、`npm run format`、`npm run jest` 或 `npm run mocha`。
 
 ## 静态检查和格式化
@@ -17,15 +28,15 @@
 
 **前端代码质量（Code Quality）**　代码质量检查可以分工。格式化器处理代码排版，静态分析工具检查可疑模式，测试则验证有具体输入的业务行为。
 
-[prettier.io](https://prettier.io/docs/comparison)
+[prettier.io](https://prettier.io/docs/comparison)　·　[独立练习](#try-f0605)
 
 **ESLint**　ESLint 解析源代码并按配置运行规则，可针对不同文件启用插件、设置规则严重程度，对部分问题提供自动修复。
 
-[eslint.org](https://eslint.org/docs/latest/use/core-concepts/)
+[eslint.org](https://eslint.org/docs/latest/use/core-concepts/)　·　[独立练习](#try-f0606)
 
 **Prettier**　Prettier 解析代码，再按统一规则输出排版，适合减少缩进、换行和引号风格带来的无关改动。
 
-[prettier.io](https://prettier.io/docs/cli)
+[prettier.io](https://prettier.io/docs/cli)　·　[独立练习](#try-f0607)
 
 </details>
 
@@ -66,11 +77,11 @@ Prettier 根据语法重新打印文本。仅把 price 后面的逗号和空格�
 
 **前端测试（Frontend Testing）**　测试按目标区分层次。独立函数可检验输入与输出，组件测试关注交互和视图，端到端测试覆盖浏览器中的完整用户流程。
 
-[docs.cypress.io](https://docs.cypress.io/app/core-concepts/testing-types)
+[docs.cypress.io](https://docs.cypress.io/app/core-concepts/testing-types)　·　[独立练习](#try-f0601)
 
 **Jest**　Jest 提供测试运行器、断言和模拟能力。检查异步结果时要把 Promise 返回给测试框架，或者在异步测试函数中等待断言完成。
 
-[jestjs.io](https://jestjs.io/docs/asynchronous)
+[jestjs.io](https://jestjs.io/docs/asynchronous)　·　[独立练习](#try-f0602)
 
 </details>
 
@@ -99,7 +110,7 @@ test('拒绝溢出',()=>expect(()=>amount(Number.MAX_SAFE_INTEGER,2)).toThrow(Ra
 
 **Mocha**　Mocha 负责组织和执行测试，断言库可自行选择。异步测试可用 `done` 回调、返回 Promise 或使用异步函数表示何时完成。
 
-[mochajs.org](https://mochajs.org/features/asynchronous-code/)
+[mochajs.org](https://mochajs.org/features/asynchronous-code/)　·　[独立练习](#try-f0603)
 
 </details>
 
@@ -127,11 +138,105 @@ Mocha 组织套件、运行测试并等待返回的 Promise。具体比较由 No
 <details>
 <summary>核对</summary>
 
-Jest 补 `test('拒绝字符串价格', () => expect(() => amount('1250',3)).toThrow(TypeError))`。先保留错误改动，确认新测试失败；撤销这行转换，确认它转绿。若测试从未见过红色，无法确定它真的能捕捉这个缺陷。
+Jest 补 `test('拒绝字符串价格', () => expect(() => amount('1250',3)).toThrow(TypeError))`。先保留错误改动，确认新测试失败。撤销这行转换，确认它转绿。若测试从未见过红色，无法确定它真的能捕捉这个缺陷。
 
 </details>
 
 [ESLint 配置文件](https://eslint.org/docs/latest/use/configure/configuration-files) · [Prettier CLI](https://prettier.io/docs/cli) · [Jest](https://jestjs.io/docs/getting-started) · [Mocha](https://mochajs.org/getting-started/)
+
+## 分项练习
+
+先合上示例，完成下列改写或推演，再展开核对。每次保留一份能证明结果的记录，例如测试输出、前后对照或时序图。
+
+<a id="try-f0605"></a>
+
+### 前端代码质量（Code Quality）
+
+制造三次彼此独立的失败，分别只影响排版、静态规则和金额结果。
+
+<details>
+<summary>核对做法与结果</summary>
+
+先改缩进，再声明未使用的变量，最后把乘法改成加法，每次改完恢复。写下 Prettier、ESLint 和业务断言各抓到的错误，三类检查要各自有证据。
+
+[回看讲解](#learn-f0605)
+
+</details>
+
+<a id="try-f0606"></a>
+
+### ESLint
+
+在计算函数里加入未使用变量。定位是哪条 ESLint 配置产生报告，再修复。
+
+<details>
+<summary>核对做法与结果</summary>
+
+运行 npm run lint，检查报告文件、行号和规则名。删除无意义变量或真正使用它。若没有报告，先查 flat config 的 files 匹配和忽略列表。
+
+[回看讲解](#learn-f0606)
+
+</details>
+
+<a id="try-f0607"></a>
+
+### Prettier
+
+在不改金额逻辑的前提下制造格式差异，先只检查，再格式化指定文件。
+
+<details>
+<summary>核对做法与结果</summary>
+
+比较检查退出码和本地差异。只对练习文件执行 prettier --write，再跑一遍检查和测试。格式稳定后业务测试仍应保持结果。
+
+[回看讲解](#learn-f0607)
+
+</details>
+
+<a id="try-f0601"></a>
+
+### 前端测试（Frontend Testing）
+
+为购物车划分三层验证，各挑一个只有该层容易发现的问题。
+
+<details>
+<summary>核对做法与结果</summary>
+
+纯函数测整数与边界，组件检查金额文本和按钮状态，浏览器验证点击、请求、失败恢复。让一次接口 503 时购物车仍保留，避免只测正常路径。
+
+[回看讲解](#learn-f0601)
+
+</details>
+
+<a id="try-f0602"></a>
+
+### Jest
+
+把零数量、字符串数量、溢出写成一组 Jest 用例，要求能判断错误种类。
+
+<details>
+<summary>核对做法与结果</summary>
+
+零数量用 toBe(0)。字符串应抛 TypeError，安全整数乘积溢出应抛 RangeError。用闭包把调用传给 toThrow，避免在注册用例时就抛出。
+
+[回看讲解](#learn-f0602)
+
+</details>
+
+<a id="try-f0603"></a>
+
+### Mocha
+
+把单价改为异步取得，故意让 Promise 拒绝一次。怎样避免测试过早显示通过？
+
+<details>
+<summary>核对做法与结果</summary>
+
+测试函数使用 async 并 await，或返回 Promise。在 Mocha 用 Node 断言库的 assert.rejects 检查预期拒绝。先让断言故意失败，确认框架确实等到了它。
+
+[回看讲解](#learn-f0603)
+
+</details>
 
 ---
 

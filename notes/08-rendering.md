@@ -8,6 +8,8 @@
 
 ## 元框架（Meta-Framework）
 
+**实战讲解**　[07.01　Next.js 用三只时钟分辨静态生成、请求渲染与增量再生成](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/01-next/README.md#learn-f0801)　·　[独立练习与参考解法](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/01-next/README.md#try-f0801)
+
 元框架建立在界面库或框架之上，为路由、数据获取、页面渲染、构建与部署提供组合方案。开发者可以围绕页面组织业务。
 
 **例子**　做文章站时，底层组件负责正文和评论外观，元框架负责把文章地址映射到页面并决定何时读取内容。
@@ -21,6 +23,8 @@
 <a id="term-02"></a>
 
 ## Next.js（React）
+
+**实战讲解**　[07.01　Next.js 用三只时钟分辨静态生成、请求渲染与增量再生成](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/01-next/README.md#learn-f0802)　·　[独立练习与参考解法](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/01-next/README.md#try-f0802)
 
 Next.js 的 App Router 默认用服务端组件组织页面和布局。需要状态、事件和浏览器能力的部分，可通过 `'use client'` 划定客户端模块边界。
 
@@ -36,6 +40,8 @@ Next.js 的 App Router 默认用服务端组件组织页面和布局。需要状
 
 ## Nuxt.js（Nuxt，Vue）
 
+**实战讲解**　[07.02　Nuxt 把服务端页面、纯客户端工作台和静态帮助放在一起](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/02-nuxt/README.md#learn-f0803)　·　[独立练习与参考解法](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/02-nuxt/README.md#try-f0803)
+
 Nuxt 基于 Vue，提供文件路由、数据获取和通用渲染。服务端先生成 HTML，浏览器再执行相应代码以接管交互，这一步称为水合。
 
 **例子**　文章标题可随首个响应到达，按钮则在客户端接管后响应点击。读取本地存储等操作可安排在挂载后执行。
@@ -49,6 +55,8 @@ Nuxt 基于 Vue，提供文件路由、数据获取和通用渲染。服务端�
 <a id="term-04"></a>
 
 ## 混合渲染模式（Hybrid Rendering）
+
+**实战讲解**　[07.01　Next.js 用三只时钟分辨静态生成、请求渲染与增量再生成](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/01-next/README.md#learn-f0804)　·　[独立练习与参考解法](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/01-next/README.md#try-f0804)
 
 混合渲染允许同一应用为不同路由或区域选择生成时机和缓存方式。关键条件是数据新鲜度、共享范围与交互需求。
 
@@ -64,6 +72,8 @@ Nuxt 基于 Vue，提供文件路由、数据获取和通用渲染。服务端�
 
 ## CSR（Client-Side Rendering，客户端渲染）
 
+**实战讲解**　[07.02　Nuxt 把服务端页面、纯客户端工作台和静态帮助放在一起](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/02-nuxt/README.md#learn-f0805)　·　[独立练习与参考解法](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/02-nuxt/README.md#try-f0805)
+
 客户端渲染把主要界面的生成交给浏览器。浏览器先取得网页入口和必要脚本，再获取数据并更新 DOM。
 
 **例子**　后台报表先显示骨架，数据返回后才绘制图表。切换筛选条件可以只更新对应区域，不必重新加载整个文档。
@@ -77,6 +87,8 @@ Nuxt 基于 Vue，提供文件路由、数据获取和通用渲染。服务端�
 <a id="term-06"></a>
 
 ## SSR（Server-Side Rendering，服务端渲染）
+
+**实战讲解**　[07.01　Next.js 用三只时钟分辨静态生成、请求渲染与增量再生成](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/01-next/README.md#learn-f0806)　·　[独立练习与参考解法](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/01-next/README.md#try-f0806)
 
 服务端渲染按请求生成页面 HTML，可以结合本次请求的上下文取数。浏览器收到内容后，仍可下载脚本接管后续交互。
 
@@ -92,6 +104,8 @@ Nuxt 基于 Vue，提供文件路由、数据获取和通用渲染。服务端�
 
 ## SSG（Static Site Generation，静态站点生成）
 
+**实战讲解**　[07.01　Next.js 用三只时钟分辨静态生成、请求渲染与增量再生成](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/01-next/README.md#learn-f0807)　·　[独立练习与参考解法](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/01-next/README.md#try-f0807)
+
 静态站点生成把页面生成工作提前到构建阶段。构建得到的 HTML 能被重复分发，适合内容相对稳定且可公开共享的页面。
 
 **例子**　帮助中心在构建时生成每篇说明。读者打开页面时可直接获取静态文件，搜索和反馈按钮仍能通过脚本工作。
@@ -106,6 +120,8 @@ Nuxt 基于 Vue，提供文件路由、数据获取和通用渲染。服务端�
 
 ## ISR（Incremental Static Regeneration，增量静态再生成）
 
+**实战讲解**　[07.01　Next.js 用三只时钟分辨静态生成、请求渲染与增量再生成](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/01-next/README.md#learn-f0808)　·　[独立练习与参考解法](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/01-next/README.md#try-f0808)
+
 增量静态再生成允许已缓存的页面在上线后按规则重新生成，减少每次内容变化都重建整个站点的开销。
 
 **例子**　以 Next.js 的按时间再验证为例，设为 60 秒后，过期后的首次访问仍可获得旧页，同时触发后台再生成。成功后后续访问才看到新页。
@@ -119,6 +135,8 @@ Nuxt 基于 Vue，提供文件路由、数据获取和通用渲染。服务端�
 <a id="term-09"></a>
 
 ## API 路由（API Routes）
+
+**实战讲解**　[07.01　Next.js 用三只时钟分辨静态生成、请求渲染与增量再生成](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/01-next/README.md#learn-f0809)　·　[独立练习与参考解法](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/01-next/README.md#try-f0809)
 
 API 路由把特定路径和 HTTP 方法映射到服务端处理函数，可在同一工程内提供数据响应。处理函数负责校验请求、授权和返回结果。
 

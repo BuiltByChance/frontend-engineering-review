@@ -1,10 +1,20 @@
 # 前端构建与质量保障实战笔记
 
-同一个购物车有四类问题。终端能算出结果，浏览器却加载失败；类型检查没有通过，转译器却有输出；构建成功，用户却点不到按钮；页面第一次正常，第二次却读了旧数据。下面从源码出发，在每一层观察可以独立检查的证据。
+同一个购物车有四类问题。终端能算出结果，浏览器却加载失败。类型检查没有通过，转译器却有输出。构建成功，用户却点不到按钮。页面第一次正常，第二次却读了旧数据。下面从源码出发，在每一层观察可以独立检查的证据。
 
 **准备**　建议 Node.js 24、npm、Python 3 与 Chrome。首次安装各章依赖需要网络。Bun、Deno、Yarn 和 pnpm 只在对应对照实验用到。每章使用自己的 package.json，先进入具体目录，再执行相应安装命令。
 
-[下载源码与笔记 ZIP](https://github.com/BuiltByChance/frontend-engineering-review/archive/refs/heads/main.zip)　·　[按词查找](practice/index.md)　·　[闭卷自测](practice/quiz.md)　·　[系列目录](https://github.com/BuiltByChance/web-protocols-review)
+[下载源码与笔记 ZIP](https://github.com/BuiltByChance/frontend-engineering-review/archive/refs/heads/main.zip)　·　[按词查找](practice/index.md)　·　[闭卷自测](practice/quiz.md)　·　[离线阅读](https://github.com/BuiltByChance/frontend-engineering-review/raw/refs/heads/main/workshop.html)　·　[18 个专题总目录](https://github.com/BuiltByChance/web-protocols-review/blob/main/WORKSHOPS.md)
+
+**9 章 · 35 个条目 · 35 道分项练习与对应解法 · 1 项综合验收**
+
+## 第一次动手
+
+从仓库下载 ZIP 并解压。准备 Node.js 24，进入 [practice/01-modules](practice/01-modules/README.md)。
+
+`node run.mjs`，再执行 `node run.cjs`
+
+**通过条件**　两种模块都得到 3750 分。
 
 ## 从模块源码做出可检查、可测试、可测量的生产包
 
@@ -42,53 +52,16 @@
 
 每章开头注明实际验证的环境和边界。章内可展开概念回顾和原始资料。示例使用练习数据，真实系统还需根据版本、权限、容量与部署环境核对。
 
----
+**离线复习**　解压后打开 `workshop.html`，可按关键词找讲解、复制代码、做题并在本机记录进度。首次装依赖和查阅外部资料可能需要网络。
 
-以下保留原有的知识速查、离线自测与独立小实验。
+## 接着练
 
-## 前端工程与渲染复习笔记
+[05　前端框架、状态与多语言](https://github.com/BuiltByChance/ui-frameworks-practice)　·　[18　版本控制与持续交付](https://github.com/BuiltByChance/git-cicd-practice)
 
-**9 章 · 97 个复习条目 · 97 道自测题 · 1 个可运行实验**
+[跨专题总目录](https://github.com/BuiltByChance/web-protocols-review/blob/main/WORKSHOPS.md)　·　[双窗口综合项目](https://github.com/BuiltByChance/web-protocols-review/blob/main/practice/project/README.md)
 
-购物车数量没变，合计金额却变了。沿着模块、构建、状态、渲染、测试和监控，判断哪些值要重算，哪些 DOM 节点需要更新。
+## 补充速查 · 前端工程与渲染
 
-[下载单文件离线手册](https://github.com/BuiltByChance/frontend-engineering-review/raw/refs/heads/main/review.html)　·　[按词查找](index.md)　·　[闭卷自测](quiz.md)　·　[动手实验](lab/README.md)　·　[下载全卷 ZIP](https://github.com/BuiltByChance/frontend-engineering-review/archive/refs/heads/main.zip)
+这里保留跨专题的 97 条知识速查。每个词条都能跳转到配套的完整练习。
 
-### 按问题选章
-
-| 章节 | 先试着回答 | 条目 |
-| --- | --- | ---: |
-| [01　一段 JavaScript 在哪里运行](notes/01-modules.md) | 同一段代码为什么能在浏览器里显示列表，在命令行里却找不到 document？ | 10 |
-| [02　从依赖清单到上线产物](notes/02-toolchain.md) | 一次构建中，哪些步骤决定安装什么、检查什么，又把什么交给浏览器？ | 12 |
-| [03　组件、状态与多语言界面](notes/03-view.md) | 购物车角标、列表和结算页如何始终显示同一份数据？ | 12 |
-| [04　样式如何组织，组件如何复用](notes/04-style.md) | 两个页面都写了 button 类，怎样避免互相改色，又能让全站共用一套主题？ | 14 |
-| [05　动作与图表如何表达变化](notes/05-motion.md) | 榜单重新排序后，怎样让读者看清某家店从第几名升到了第几名？ | 8 |
-| [06　测试、代码检查和可运行文档](notes/06-quality.md) | 提交按钮一直转圈，应该用哪种测试复现，又怎样让下一位开发者看懂预期行为？ | 10 |
-| [07　线上页面为何变慢或出错](notes/07-production.md) | 测试机加载很快，用户却说页面慢、按钮卡、保存无反应，怎样区分这些症状？ | 10 |
-| [08　页面在什么时候生成](notes/08-rendering.md) | 同一商城的帮助中心、商品详情、账户余额和交互式筛选器，适合共享同一种渲染方式吗？ | 9 |
-| [09　静态站点、部署与跨平台体验](notes/09-delivery.md) | 生成网页、把网页发布出去、让它离线可用，这三件事分别需要什么？ | 12 |
-
-### 动手验证 · [购物车与 DOM 更新](lab/README.md)
-
-对比两种更新策略，观察相同结果背后的写入次数。下载后用浏览器打开 `lab/demo.html`，无需网络。
-
-### 分三轮复习
-
-1. **第一次阅读**　从目录中选一个不会回答的问题。读完一章，借助章末场景，把每个名词放回实际流程。
-2. **隔天复述**　做对应章节的[折叠自测](quiz.md)。给商品详情、用户购物车和帮助中心各选一种渲染方式。标记数据新鲜度、缓存范围、脚本接管和上线指标。
-3. **一周后检验**　先做下方综合题，再运行实验。改一个输入，解释输出为何改变。
-
-#### 商品介绍允许短暂过期，余额只能本人看，优惠倒计时每秒更新，怎样组合渲染策略？
-
-<details>
-<summary>查看一种可行的回答</summary>
-
-商品介绍可做静态生成并按需再生成。余额走鉴权后的请求时渲染或私有数据请求，避免共享缓存。倒计时由客户端更新，支付时仍按服务端时间判断资格。最后检查加载、交互与布局稳定性。
-
-</details>
-
-### 离线与来源
-
-把 `review.html` 下载到本地，用浏览器打开即可搜索、切换自测、标记掌握程度。进度仅保存在当前浏览器可用的本地存储中，换设备或移动文件后可能无法沿用。打开外部资料需要联网。
-
-每个条目都附有项目文档、标准、原始论文或维护团队的技术资料。示例用于说明工作机制，具体参数与默认行为请按使用版本核对。
+[词条索引](index.md)　·　[概念自测](quiz.md)　·　[离线速查](https://github.com/BuiltByChance/frontend-engineering-review/raw/refs/heads/main/review.html)　·　[小实验 · 购物车与 DOM 更新](lab/README.md)

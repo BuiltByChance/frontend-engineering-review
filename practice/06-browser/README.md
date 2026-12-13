@@ -6,6 +6,17 @@
 
 **实测**　Cypress 15 内置 Electron 对本机静态站的两条流程
 
+<details>
+<summary>本章文件 · 5 份</summary>
+
+- [cypress/e2e/checkout.cy.js](cypress/e2e/checkout.cy.js)
+- [cypress.config.cjs](cypress.config.cjs)
+- [index.html](index.html)
+- [package.json](package.json)
+- [quote.json](quote.json)
+
+</details>
+
 <a id="learn-f0604"></a>
 
 <details>
@@ -13,7 +24,7 @@
 
 **Cypress**　Cypress 可以在浏览器里驱动应用。相连的查询与断言会在超时范围内重试，适合等待异步界面达到可观察的状态。
 
-[docs.cypress.io](https://docs.cypress.io/app/core-concepts/retry-ability)
+[docs.cypress.io](https://docs.cypress.io/app/core-concepts/retry-ability)　·　[独立练习](#try-f0604)
 
 </details>
 
@@ -72,6 +83,25 @@ Cypress 会把命令排入队列。第一条只观察真实的 /quote.json，先
 </details>
 
 [Cypress 端到端测试](https://docs.cypress.io/app/end-to-end-testing/writing-your-first-end-to-end-test) · [自动重试](https://docs.cypress.io/app/core-concepts/retry-ability) · [网络拦截](https://docs.cypress.io/api/commands/intercept)
+
+## 分项练习
+
+先合上示例，完成下列改写或推演，再展开核对。每次保留一份能证明结果的记录，例如测试输出、前后对照或时序图。
+
+<a id="try-f0604"></a>
+
+### Cypress
+
+第一次结算报价返回 503，第二次恢复正常，写一条端到端重试用例。
+
+<details>
+<summary>核对做法与结果</summary>
+
+点击之前只拦截第一次请求，等待对应别名并断言价格未丢，第二次恢复真实本地响应并看到 B-7。避免依赖固定等待时间，确认两个请求确实发出。
+
+[回看讲解](#learn-f0604)
+
+</details>
 
 ---
 
