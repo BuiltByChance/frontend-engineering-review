@@ -8,7 +8,9 @@
 
 ## 包管理器（Package Manager）
 
-**实战讲解**　[04.03　用 npm、Yarn 和 pnpm 重建同一棵依赖树](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/03-packages/README.md#learn-f0201)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/03-packages/README.md#try-f0201)
+**第一次学**　[包管理器怎样把一句 require 变成可调用的函数](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/learn/package-manager.md)
+
+**边做边看**　[04.03　用 npm、Yarn 和 pnpm 重建同一棵依赖树](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/03-packages/README.md#learn-f0201)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/03-packages/README.md#try-f0201)
 
 包管理器解析版本范围，下载依赖，组织直接依赖和传递依赖。清单表达项目接受的版本，锁文件记录一次具体解析结果。
 
@@ -24,7 +26,9 @@
 
 ## npm（NPM）
 
-**实战讲解**　[04.03　用 npm、Yarn 和 pnpm 重建同一棵依赖树](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/03-packages/README.md#learn-f0202)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/03-packages/README.md#try-f0202)
+**第一次学**　[npm 从安装一份依赖到凭锁文件重新安装](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/learn/npm.md)
+
+**边做边看**　[04.03　用 npm、Yarn 和 pnpm 重建同一棵依赖树](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/03-packages/README.md#learn-f0202)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/03-packages/README.md#try-f0202)
 
 npm 提供命令行工具来安装包、运行脚本和维护依赖。应用项目通常在开发时更新依赖，在持续集成中按锁文件执行干净安装。
 
@@ -40,7 +44,9 @@ npm 提供命令行工具来安装包、运行脚本和维护依赖。应用项�
 
 ## Yarn（yarnpkg）
 
-**实战讲解**　[04.03　用 npm、Yarn 和 pnpm 重建同一棵依赖树](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/03-packages/README.md#learn-f0203)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/03-packages/README.md#try-f0203)
+**第一次学**　[Yarn 为什么安装成功后找不到 node_modules 也能运行](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/learn/yarn.md)
+
+**边做边看**　[04.03　用 npm、Yarn 和 pnpm 重建同一棵依赖树](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/03-packages/README.md#learn-f0203)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/03-packages/README.md#try-f0203)
 
 Yarn 是包管理器，旧版还提供 `yarnpkg` 命令名。现代 Yarn 的 Plug'n'Play 模式通过加载文件记录包的位置和可见依赖。
 
@@ -56,7 +62,9 @@ Yarn 是包管理器，旧版还提供 `yarnpkg` 命令名。现代 Yarn 的 Plu
 
 ## pnpm
 
-**实战讲解**　[04.03　用 npm、Yarn 和 pnpm 重建同一棵依赖树](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/03-packages/README.md#learn-f0204)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/03-packages/README.md#try-f0204)
+**第一次学**　[pnpm 的包存在何处，为什么同一个文件可以被几个项目复用](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/learn/pnpm.md)
+
+**边做边看**　[04.03　用 npm、Yarn 和 pnpm 重建同一棵依赖树](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/03-packages/README.md#learn-f0204)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/03-packages/README.md#try-f0204)
 
 pnpm 在常用的隔离布局中复用内容寻址存储，通过链接把包文件放入项目，并用符号链接表达包之间的依赖关系。
 
@@ -72,7 +80,9 @@ pnpm 在常用的隔离布局中复用内容寻址存储，通过链接把包文
 
 ## 编译器与转译器（Compiler / Transpiler）
 
-**实战讲解**　[04.02　给订单金额加上静态检查和运行时边界](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/02-types/README.md#learn-f0205)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/02-types/README.md#try-f0205)
+**第一次学**　[编译器和转译器怎样处理一行 TypeScript](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/learn/compilers.md)
+
+**边做边看**　[04.02　给订单金额加上静态检查和运行时边界](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/02-types/README.md#learn-f0205)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/02-types/README.md#try-f0205)
 
 编译器把源程序转换为目标形式。前端常把从一种源码语法转换到另一种源码语法称作转译，类型检查可以独立执行。
 
@@ -88,7 +98,9 @@ pnpm 在常用的隔离布局中复用内容寻址存储，通过链接把包文
 
 ## Babel
 
-**实战讲解**　[04.02　给订单金额加上静态检查和运行时边界](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/02-types/README.md#learn-f0206)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/02-types/README.md#try-f0206)
+**第一次学**　[Babel 把 TypeScript 变成 JavaScript 后，为什么仍会算错](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/learn/babel.md)
+
+**边做边看**　[04.02　给订单金额加上静态检查和运行时边界](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/02-types/README.md#learn-f0206)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/02-types/README.md#try-f0206)
 
 Babel 用插件和预设把现代 JavaScript 语法转换成目标环境能理解的形式，也可转换 JSX 等语法扩展。
 
@@ -104,7 +116,9 @@ Babel 用插件和预设把现代 JavaScript 语法转换成目标环境能理�
 
 ## 前端构建工具（Build Tools）
 
-**实战讲解**　[04.04　五种构建工具，共用一个验收页面](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/04-build/README.md#learn-f0207)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/04-build/README.md#try-f0207)
+**第一次学**　[前端构建工具把哪些文件变成了能交给浏览器的东西](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/learn/build-tools.md)
+
+**边做边看**　[04.04　五种构建工具，共用一个验收页面](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/04-build/README.md#learn-f0207)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/04-build/README.md#try-f0207)
 
 构建工具从入口追踪模块和资源，应用转换规则，再把依赖图输出成浏览器可加载的文件。分块决定何时下载哪些代码。
 
@@ -120,7 +134,9 @@ Babel 用插件和预设把现代 JavaScript 语法转换成目标环境能理�
 
 ## webpack（Webpack）
 
-**实战讲解**　[04.04　五种构建工具，共用一个验收页面](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/04-build/README.md#learn-f0208)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/04-build/README.md#try-f0208)
+**第一次学**　[webpack 怎么从一个入口追到整个依赖图](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/learn/webpack.md)
+
+**边做边看**　[04.04　五种构建工具，共用一个验收页面](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/04-build/README.md#learn-f0208)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/04-build/README.md#try-f0208)
 
 webpack 从入口建立模块图，用 loader 转换具体文件，用插件参与构建过程与产物处理。多个普通 loader 通常从右向左执行。
 
@@ -136,7 +152,9 @@ webpack 从入口建立模块图，用 loader 转换具体文件，用插件参�
 
 ## Vite
 
-**实战讲解**　[04.04　五种构建工具，共用一个验收页面](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/04-build/README.md#learn-f0209)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/04-build/README.md#try-f0209)
+**第一次学**　[Vite 开发时打开的是哪份页面，发布时又该交哪一份](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/learn/vite.md)
+
+**边做边看**　[04.04　五种构建工具，共用一个验收页面](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/04-build/README.md#learn-f0209)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/04-build/README.md#try-f0209)
 
 Vite 的开发服务器利用原生 ES 模块和即时转换提供模块热更新。生产构建则生成适合部署的优化资源，两者目的不同。
 
@@ -152,7 +170,9 @@ Vite 的开发服务器利用原生 ES 模块和即时转换提供模块热更�
 
 ## Rollup
 
-**实战讲解**　[04.04　五种构建工具，共用一个验收页面](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/04-build/README.md#learn-f0210)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/04-build/README.md#try-f0210)
+**第一次学**　[Rollup 怎样把两个 ES 模块合成一个文件](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/learn/rollup.md)
+
+**边做边看**　[04.04　五种构建工具，共用一个验收页面](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/04-build/README.md#learn-f0210)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/04-build/README.md#try-f0210)
 
 Rollup 以模块为单位分析导入导出关系，按目标格式打包应用或库。它能在保持程序行为的前提下移除未使用的代码。
 
@@ -168,7 +188,9 @@ Rollup 以模块为单位分析导入导出关系，按目标格式打包应用�
 
 ## esbuild
 
-**实战讲解**　[04.04　五种构建工具，共用一个验收页面](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/04-build/README.md#learn-f0211)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/04-build/README.md#try-f0211)
+**第一次学**　[esbuild 的转换、打包和压缩怎样分别看出来](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/learn/esbuild.md)
+
+**边做边看**　[04.04　五种构建工具，共用一个验收页面](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/04-build/README.md#learn-f0211)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/04-build/README.md#try-f0211)
 
 esbuild 提供快速转换、打包和压缩功能。它能解析 TypeScript 并移除类型语法，转换主要按单个文件进行。
 
@@ -184,7 +206,9 @@ esbuild 提供快速转换、打包和压缩功能。它能解析 TypeScript 并
 
 ## Rspack
 
-**实战讲解**　[04.04　五种构建工具，共用一个验收页面](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/04-build/README.md#learn-f0212)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/04-build/README.md#try-f0212)
+**第一次学**　[Rspack 迁移练习，怎样证明换工具没有改坏页面](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/learn/rspack.md)
+
+**边做边看**　[04.04　五种构建工具，共用一个验收页面](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/04-build/README.md#learn-f0212)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/04-build/README.md#try-f0212)
 
 Rspack 使用 Rust 实现打包核心，并提供兼容许多 webpack 配置、loader 和插件的接口，适合评估既有工程的构建迁移。
 

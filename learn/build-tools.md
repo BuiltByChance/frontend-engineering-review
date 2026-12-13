@@ -2,7 +2,7 @@
 
 [专题首页](../README.md)　·　[从头学](README.md)　·　[配套实作](../practice/04-build/README.md)　·　[独立练习](../practice/04-build/README.md#try-f0207)
 
-**第一次读代码**　[基础课](basics/README.md)　·　[赋值、字符串、真假、条件与逐行跟踪](basics/thinking.md)　·　[Node.js、npm、模块和 import](basics/modules.md)
+**第一次读代码**　[基础课](basics/README.md)　·　[术语和符号](basics/symbols.md)　·　[赋值、字符串、真假、条件与逐行跟踪](basics/thinking.md)　·　[Node.js、npm、模块和 import](basics/modules.md)
 
 **需要时回看**　[ES Modules](esm.md)　·　[包管理器](package-manager.md)
 

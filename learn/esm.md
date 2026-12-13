@@ -2,7 +2,9 @@
 
 [专题首页](../README.md)　·　[从头学](README.md)　·　[配套实作](../practice/01-modules/README.md)　·　[独立练习](../practice/01-modules/README.md#try-f0103)
 
-**第一次读代码**　[基础课](basics/README.md)　·　[函数、参数、返回值、箭头与回调](basics/functions.md)　·　[对象、数组、循环、解构、map 与展开](basics/js-data.md)　·　[Promise、then、await 和错误处理](basics/async.md)
+**第一次读代码**　[基础课](basics/README.md)　·　[术语和符号](basics/symbols.md)　·　[函数、参数、返回值、箭头与回调](basics/functions.md)　·　[对象、数组、循环、解构、map 与展开](basics/js-data.md)　·　[Promise、then、await 和错误处理](basics/async.md)
+
+[先猜结果，再一步步核对](walk.md#walk-import)
 
 **需要时回看**　[前端模块化](modularity.md)　·　[JavaScript 运行时](js-runtime.md)
 

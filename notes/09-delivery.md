@@ -8,7 +8,9 @@
 
 ## 静态站点生成器（Static Site Generator）
 
-**实战讲解**　[07.03　Gatsby 把页面组件和构建期查询变成静态文件](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/03-gatsby/README.md#learn-f0901)　·　[独立练习与参考解法](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/03-gatsby/README.md#try-f0901)
+**第一次学**　[静态站点生成器怎样把两条文字做成一座能点击的网站](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/learn/static-generator.md)
+
+**边做边看**　[07.03　Gatsby 把页面组件和构建期查询变成静态文件](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/03-gatsby/README.md#learn-f0901)　·　[独立练习与参考解法](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/03-gatsby/README.md#try-f0901)
 
 静态站点生成器在构建时读取内容和模板，产出可由文件服务器分发的 HTML 与其他资源。SSG 描述生成策略，生成器负责实现它。
 
@@ -24,7 +26,9 @@
 
 ## Gatsby
 
-**实战讲解**　[07.03　Gatsby 把页面组件和构建期查询变成静态文件](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/03-gatsby/README.md#learn-f0902)　·　[独立练习与参考解法](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/03-gatsby/README.md#try-f0902)
+**第一次学**　[Gatsby 怎样把构建时查到的免运门槛写进网页](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/learn/gatsby.md)
+
+**边做边看**　[07.03　Gatsby 把页面组件和构建期查询变成静态文件](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/03-gatsby/README.md#learn-f0902)　·　[独立练习与参考解法](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/03-gatsby/README.md#try-f0902)
 
 Gatsby 基于 React，默认可在构建期预渲染页面，再由浏览器接管交互。它也提供延迟静态生成与服务端渲染等选项。
 
@@ -40,7 +44,9 @@ Gatsby 基于 React，默认可在构建期预渲染页面，再由浏览器接�
 
 ## Hugo
 
-**实战讲解**　[07.04　Hugo 用两套模板生成带目录的帮助站](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/04-hugo/README.md#learn-f0903)　·　[独立练习与参考解法](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/04-hugo/README.md#try-f0903)
+**第一次学**　[Hugo 里一篇 Markdown 怎样变成页面和目录上的一条链接](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/learn/hugo.md)
+
+**边做边看**　[07.04　Hugo 用两套模板生成带目录的帮助站](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/04-hugo/README.md#learn-f0903)　·　[独立练习与参考解法](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/04-hugo/README.md#try-f0903)
 
 Hugo 以内容文件、布局模板和站点配置为输入，适合组织文档、博客与分类页，提供本地预览和正式构建命令。
 
@@ -56,7 +62,9 @@ Hugo 以内容文件、布局模板和站点配置为输入，适合组织文档
 
 ## Jekyll
 
-**实战讲解**　[07.05　Jekyll 从带日期的 Markdown 生成更新记录](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/05-jekyll/README.md#learn-f0904)　·　[独立练习与参考解法](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/05-jekyll/README.md#try-f0904)
+**第一次学**　[Jekyll 里一篇带日期的文章怎样进入首页](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/learn/jekyll.md)
+
+**边做边看**　[07.05　Jekyll 从带日期的 Markdown 生成更新记录](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/05-jekyll/README.md#learn-f0904)　·　[独立练习与参考解法](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/05-jekyll/README.md#try-f0904)
 
 Jekyll 用布局、模板与内容文件生成静态网页。文件开头由分隔线包围的 YAML 块称为 Front Matter，用于声明页面元数据。
 
@@ -72,7 +80,9 @@ Jekyll 用布局、模板与内容文件生成静态网页。文件开头由分�
 
 ## 静态资源托管（Static Hosting）
 
-**实战讲解**　[07.06　同一份静态产物如何交给三种平台](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/06-host/README.md#learn-f0905)　·　[独立练习与参考解法](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/06-host/README.md#try-f0905)
+**第一次学**　[静态资源托管为什么首页正常，二级页却没有样式](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/learn/static-hosting.md)
+
+**边做边看**　[07.06　同一份静态产物如何交给三种平台](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/06-host/README.md#learn-f0905)　·　[独立练习与参考解法](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/06-host/README.md#try-f0905)
 
 静态托管按路径分发已经生成的 HTML、脚本、样式和图片。托管平台也可能提供构建服务，但生成产物与对外提供文件是两个环节。
 
@@ -88,7 +98,9 @@ Jekyll 用布局、模板与内容文件生成静态网页。文件开头由分�
 
 ## Netlify
 
-**实战讲解**　[07.06　同一份静态产物如何交给三种平台](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/06-host/README.md#learn-f0906)　·　[独立练习与参考解法](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/06-host/README.md#try-f0906)
+**第一次学**　[Netlify 怎样从项目文件夹中挑出真正要公开的那三份文件](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/learn/netlify.md)
+
+**边做边看**　[07.06　同一份静态产物如何交给三种平台](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/06-host/README.md#learn-f0906)　·　[独立练习与参考解法](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/06-host/README.md#try-f0906)
 
 Netlify 可以发布构建目录，并通过重写规则让特定请求获得不同路径的内容，同时保留用户在地址栏看到的原路径。
 
@@ -104,7 +116,9 @@ Netlify 可以发布构建目录，并通过重写规则让特定请求获得不
 
 ## Vercel
 
-**实战讲解**　[07.06　同一份静态产物如何交给三种平台](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/06-host/README.md#learn-f0907)　·　[独立练习与参考解法](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/06-host/README.md#try-f0907)
+**第一次学**　[Vercel 上的预览已经是 B，为什么正式网址还是 A](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/learn/vercel.md)
+
+**边做边看**　[07.06　同一份静态产物如何交给三种平台](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/06-host/README.md#learn-f0907)　·　[独立练习与参考解法](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/06-host/README.md#try-f0907)
 
 Vercel 将开发、预览和生产环境区分开来，可为代码变更建立单独的预览部署，供团队在进入正式环境前验证页面。
 
@@ -120,7 +134,9 @@ Vercel 将开发、预览和生产环境区分开来，可为代码变更建立�
 
 ## GitHub Pages
 
-**实战讲解**　[07.06　同一份静态产物如何交给三种平台](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/06-host/README.md#learn-f0908)　·　[独立练习与参考解法](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/06-host/README.md#try-f0908)
+**第一次学**　[GitHub Pages 为什么提交了网页，打开仓库却看到说明文件](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/learn/github-pages.md)
+
+**边做边看**　[07.06　同一份静态产物如何交给三种平台](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/06-host/README.md#learn-f0908)　·　[独立练习与参考解法](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/06-host/README.md#try-f0908)
 
 GitHub Pages 从仓库中的内容或工作流生成的静态产物发布站点。默认项目站点的地址通常带有仓库名这一层路径。
 
@@ -136,7 +152,9 @@ GitHub Pages 从仓库中的内容或工作流生成的静态产物发布站点�
 
 ## 前端跨平台（Cross-Platform Development）
 
-**实战讲解**　[07.07　React Native 用同一组件实现带上限的移动书单](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/07-native/README.md#learn-f0909)　·　[独立练习与参考解法](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/07-native/README.md#try-f0909)
+**第一次学**　[前端跨平台开发先决定哪些代码可以共用](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/learn/cross-platform.md)
+
+**边做边看**　[07.07　React Native 用同一组件实现带上限的移动书单](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/07-native/README.md#learn-f0909)　·　[独立练习与参考解法](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/07-native/README.md#try-f0909)
 
 跨平台开发让多种终端共享部分代码和设计，同时在设备能力、输入方式、导航习惯与可访问性上保留必要差异。
 
@@ -152,7 +170,9 @@ GitHub Pages 从仓库中的内容或工作流生成的静态产物发布站点�
 
 ## React Native
 
-**实战讲解**　[07.07　React Native 用同一组件实现带上限的移动书单](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/07-native/README.md#learn-f0910)　·　[独立练习与参考解法](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/07-native/README.md#try-f0910)
+**第一次学**　[React Native 的 View、Text、Pressable 如何组成一张能增减的书单](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/learn/react-native.md)
+
+**边做边看**　[07.07　React Native 用同一组件实现带上限的移动书单](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/07-native/README.md#learn-f0910)　·　[独立练习与参考解法](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/07-native/README.md#try-f0910)
 
 React Native 用 React 描述界面，通过平台原生组件展示视图、文字和交互。平台间可共享组件逻辑及部分界面代码。
 
@@ -168,7 +188,9 @@ React Native 用 React 描述界面，通过平台原生组件展示视图、文
 
 ## Flutter Web
 
-**实战讲解**　[07.08　Flutter Web 创建书单、测试交互并交付浏览器产物](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/08-flutter/README.md#learn-f0911)　·　[独立练习与参考解法](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/08-flutter/README.md#try-f0911)
+**第一次学**　[Flutter Web 从 Dart 的第一个括号读到按钮为什么会变灰](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/learn/flutter-web.md)
+
+**边做边看**　[07.08　Flutter Web 创建书单、测试交互并交付浏览器产物](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/08-flutter/README.md#learn-f0911)　·　[独立练习与参考解法](https://github.com/BuiltByChance/rendering-platforms-practice/blob/main/practice/08-flutter/README.md#try-f0911)
 
 Flutter Web 把使用 Dart 与 Flutter 编写的界面部署到浏览器，适合重用已有应用的组件和交互逻辑。
 
@@ -184,7 +206,9 @@ Flutter Web 把使用 Dart 与 Flutter 编写的界面部署到浏览器，适�
 
 ## 渐进式 Web 应用（PWA，Progressive Web Apps）
 
-**实战讲解**　[01.03　同时排查页面策略、跨源读取和离线缓存](https://github.com/BuiltByChance/browser-dom-practice/blob/main/practice/03-offline/README.md#learn-f0912)　·　[独立练习与参考解法](https://github.com/BuiltByChance/browser-dom-practice/blob/main/practice/03-offline/README.md#try-f0912)
+**第一次学**　[渐进式 Web 应用 PWA 怎样在断网后仍能打开](https://github.com/BuiltByChance/browser-dom-practice/blob/main/learn/pwa.md)
+
+**边做边看**　[01.03　同时排查页面策略、跨源读取和离线缓存](https://github.com/BuiltByChance/browser-dom-practice/blob/main/practice/03-offline/README.md#learn-f0912)　·　[独立练习与参考解法](https://github.com/BuiltByChance/browser-dom-practice/blob/main/practice/03-offline/README.md#try-f0912)
 
 PWA 在网页基础上逐步加入应用能力。Web 应用清单描述名称、图标和启动方式，Service Worker 可管理请求并配合缓存支持离线体验。
 

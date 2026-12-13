@@ -2,7 +2,7 @@
 
 [专题首页](../README.md)　·　[从头学](README.md)　·　[配套实作](../practice/02-types/README.md)　·　[独立练习](../practice/02-types/README.md#try-f0206)
 
-**第一次读代码**　[基础课](basics/README.md)　·　[从本机地址到 HTTP 请求与 JSON 响应](basics/network.md)　·　[打开终端、进入目录、读命令、停止服务](basics/terminal.md)　·　[TypeScript 类型、联合、泛型与可选值](basics/types.md)　·　[对象、数组、循环、解构、map 与展开](basics/js-data.md)
+**第一次读代码**　[基础课](basics/README.md)　·　[术语和符号](basics/symbols.md)　·　[从本机地址到 HTTP 请求与 JSON 响应](basics/network.md)　·　[打开终端、进入目录、读命令、停止服务](basics/terminal.md)　·　[TypeScript 类型、联合、泛型与可选值](basics/types.md)　·　[对象、数组、循环、解构、map 与展开](basics/js-data.md)
 
 **需要时回看**　[编译器与转译器](compilers.md)　·　[TypeScript](typescript.md)
 

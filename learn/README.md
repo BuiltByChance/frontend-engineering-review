@@ -1,8 +1,16 @@
 # 前端构建与质量保障 · 从头学
 
-[专题首页](../README.md)　·　[从保存文件开始](basics/README.md)　·　[按词找练习](../practice/index.md)　·　[闭卷自测](../practice/quiz.md)
+[专题首页](../README.md)　·　[从保存文件开始](basics/README.md)　·　[查语法](basics/symbols.md)　·　[逐步看](walk.md)　·　[按词找练习](../practice/index.md)　·　[闭卷自测](../practice/quiz.md)
 
 先让两个文件合作算票价，再把代码交给不同工具。保留相同输入，观察它们分别改变了文件、运行方式还是检查结果。
+
+## 先完成一件小事　把一段计算拆进两个文件
+
+[打开终端、进入目录、读命令、停止服务](basics/terminal.md) → [Node.js、npm、模块和 import](basics/modules.md) → [前端模块化](modularity.md) → [ES Modules](esm.md) → [CommonJS](commonjs.md)
+
+找到导出的位置，读出调用时的输入，比较两种模块写法的输出。
+
+## 逐篇学习
 
 第一次读代码，先按 [基础课目录](basics/README.md) 选择要补的写法。每篇开头给出本篇会用到的基础。遇到长程序先跟一组明确输入，看执行到哪一行时结果发生变化。
 
@@ -46,4 +54,4 @@
 
 ---
 
-[专题首页](../README.md)　·　[从保存文件开始](basics/README.md)　·　[按词找练习](../practice/index.md)　·　[闭卷自测](../practice/quiz.md)
+[专题首页](../README.md)　·　[从保存文件开始](basics/README.md)　·　[查语法](basics/symbols.md)　·　[逐步看](walk.md)　·　[按词找练习](../practice/index.md)　·　[闭卷自测](../practice/quiz.md)

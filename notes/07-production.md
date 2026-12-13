@@ -8,7 +8,9 @@
 
 ## 前端性能优化（Web Performance）
 
-**实战讲解**　[04.09　用一处可观察的布局偏移练习性能优化](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/09-performance/README.md#learn-f0701)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/09-performance/README.md#try-f0701)
+**第一次学**　[前端性能优化怎样从一个会挪动的按钮开始](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/learn/web-performance.md)
+
+**边做边看**　[04.09　用一处可观察的布局偏移练习性能优化](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/09-performance/README.md#learn-f0701)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/09-performance/README.md#try-f0701)
 
 性能优化要先定位用户在等什么。以首屏大图为例，可以把首字节等待、资源发现延迟、下载时间和下载完成后的渲染延迟分开测量。
 
@@ -24,7 +26,9 @@
 
 ## Lighthouse
 
-**实战讲解**　[04.09　用一处可观察的布局偏移练习性能优化](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/09-performance/README.md#learn-f0702)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/09-performance/README.md#try-f0702)
+**第一次学**　[Lighthouse 怎样读一次性能报告，并做有意义的前后对照](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/learn/lighthouse.md)
+
+**边做边看**　[04.09　用一处可观察的布局偏移练习性能优化](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/09-performance/README.md#learn-f0702)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/09-performance/README.md#try-f0702)
 
 Lighthouse 在指定环境中自动审核性能、可访问性等项目，输出分项结果与改进建议，适合建立可重复的实验室基线。
 
@@ -40,7 +44,9 @@ Lighthouse 在指定环境中自动审核性能、可访问性等项目，输出
 
 ## Web Vitals 与 Core Web Vitals
 
-**实战讲解**　[04.09　用一处可观察的布局偏移练习性能优化](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/09-performance/README.md#learn-f0703)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/09-performance/README.md#try-f0703)
+**第一次学**　[Web Vitals 把「页面体验不好」拆成三个能分别测量的问题](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/learn/web-vitals.md)
+
+**边做边看**　[04.09　用一处可观察的布局偏移练习性能优化](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/09-performance/README.md#learn-f0703)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/09-performance/README.md#try-f0703)
 
 Web Vitals 是度量网页体验的一组指标。核心指标 LCP 反映主要内容呈现速度，INP 反映交互响应，CLS 反映视觉稳定性。
 
@@ -56,7 +62,9 @@ Web Vitals 是度量网页体验的一组指标。核心指标 LCP 反映主要�
 
 ## 前端监控（Real User Monitoring，RUM）
 
-**实战讲解**　[17.05　浏览器里点一次失败，用请求编号找到同一条服务端日志](https://github.com/BuiltByChance/observability-practice/blob/main/practice/05-browser/README.md#learn-f0704)　·　[独立练习与参考解法](https://github.com/BuiltByChance/observability-practice/blob/main/practice/05-browser/README.md#try-f0704)
+**第一次学**　[前端监控，用户点了一次查书，浏览器等了多久](https://github.com/BuiltByChance/observability-practice/blob/main/learn/real-user-monitoring.md)
+
+**边做边看**　[17.05　浏览器里点一次失败，用请求编号找到同一条服务端日志](https://github.com/BuiltByChance/observability-practice/blob/main/practice/05-browser/README.md#learn-f0704)　·　[独立练习与参考解法](https://github.com/BuiltByChance/observability-practice/blob/main/practice/05-browser/README.md#try-f0704)
 
 前端监控收集异常、性能与请求信息。真实用户监测在实际访问中采样，把指标和页面、版本、设备等维度关联起来。
 
@@ -72,7 +80,9 @@ Web Vitals 是度量网页体验的一组指标。核心指标 LCP 反映主要�
 
 ## Sentry
 
-**实战讲解**　[17.05　浏览器里点一次失败，用请求编号找到同一条服务端日志](https://github.com/BuiltByChance/observability-practice/blob/main/practice/05-browser/README.md#learn-f0705)　·　[独立练习与参考解法](https://github.com/BuiltByChance/observability-practice/blob/main/practice/05-browser/README.md#try-f0705)
+**第一次学**　[Sentry 从一次 503 追到经过筛选的错误事件](https://github.com/BuiltByChance/observability-practice/blob/main/learn/sentry.md)
+
+**边做边看**　[17.05　浏览器里点一次失败，用请求编号找到同一条服务端日志](https://github.com/BuiltByChance/observability-practice/blob/main/practice/05-browser/README.md#learn-f0705)　·　[独立练习与参考解法](https://github.com/BuiltByChance/observability-practice/blob/main/practice/05-browser/README.md#try-f0705)
 
 Sentry 可采集前端异常并呈现调用栈。Source Map 描述发布脚本与源文件的位置关系，帮助把压缩后的错误还原到可读代码。
 
@@ -88,7 +98,9 @@ Sentry 可采集前端异常并呈现调用栈。Source Map 描述发布脚本�
 
 ## LogRocket
 
-**实战讲解**　[17.06　给 LogRocket 和 New Relic 定义同一个可核对的页面动作](https://github.com/BuiltByChance/observability-practice/blob/main/practice/06-rum/README.md#learn-f0706)　·　[独立练习与参考解法](https://github.com/BuiltByChance/observability-practice/blob/main/practice/06-rum/README.md#try-f0706)
+**第一次学**　[LogRocket 先记录一次可查找的操作，再理解会话回放](https://github.com/BuiltByChance/observability-practice/blob/main/learn/logrocket.md)
+
+**边做边看**　[17.06　给 LogRocket 和 New Relic 定义同一个可核对的页面动作](https://github.com/BuiltByChance/observability-practice/blob/main/practice/06-rum/README.md#learn-f0706)　·　[独立练习与参考解法](https://github.com/BuiltByChance/observability-practice/blob/main/practice/06-rum/README.md#try-f0706)
 
 LogRocket 可通过记录 DOM 及其变化重建会话，帮助理解错误发生前后用户进行了哪些操作、界面显示了什么。
 
@@ -104,7 +116,9 @@ LogRocket 可通过记录 DOM 及其变化重建会话，帮助理解错误发�
 
 ## New Relic
 
-**实战讲解**　[17.06　给 LogRocket 和 New Relic 定义同一个可核对的页面动作](https://github.com/BuiltByChance/observability-practice/blob/main/practice/06-rum/README.md#learn-f0707)　·　[独立练习与参考解法](https://github.com/BuiltByChance/observability-practice/blob/main/practice/06-rum/README.md#try-f0707)
+**第一次学**　[New Relic 把每次查书变成可分组统计的页面动作](https://github.com/BuiltByChance/observability-practice/blob/main/learn/new-relic.md)
+
+**边做边看**　[17.06　给 LogRocket 和 New Relic 定义同一个可核对的页面动作](https://github.com/BuiltByChance/observability-practice/blob/main/practice/06-rum/README.md#learn-f0707)　·　[独立练习与参考解法](https://github.com/BuiltByChance/observability-practice/blob/main/practice/06-rum/README.md#try-f0707)
 
 New Relic 的浏览器监测通过页面端代理收集加载、交互、异步请求和 JavaScript 错误等信息，便于从整体趋势下钻到具体页面。
 
@@ -120,7 +134,9 @@ New Relic 的浏览器监测通过页面端代理收集加载、交互、异步�
 
 ## 前端安全（Browser Security）
 
-**实战讲解**　[01.03　同时排查页面策略、跨源读取和离线缓存](https://github.com/BuiltByChance/browser-dom-practice/blob/main/practice/03-offline/README.md#learn-f0708)　·　[独立练习与参考解法](https://github.com/BuiltByChance/browser-dom-practice/blob/main/practice/03-offline/README.md#try-f0708)
+**第一次学**　[前端安全从一行书名开始](https://github.com/BuiltByChance/browser-dom-practice/blob/main/learn/browser-security.md)
+
+**边做边看**　[01.03　同时排查页面策略、跨源读取和离线缓存](https://github.com/BuiltByChance/browser-dom-practice/blob/main/practice/03-offline/README.md#learn-f0708)　·　[独立练习与参考解法](https://github.com/BuiltByChance/browser-dom-practice/blob/main/practice/03-offline/README.md#try-f0708)
 
 浏览器用源隔离不同站点的脚本和数据。常见 HTTP 地址的源由协议、主机名和端口共同决定，路径不影响同源判断。
 
@@ -136,7 +152,9 @@ New Relic 的浏览器监测通过页面端代理收集加载、交互、异步�
 
 ## CSP（Content Security Policy，内容安全策略）
 
-**实战讲解**　[01.03　同时排查页面策略、跨源读取和离线缓存](https://github.com/BuiltByChance/browser-dom-practice/blob/main/practice/03-offline/README.md#learn-f0709)　·　[独立练习与参考解法](https://github.com/BuiltByChance/browser-dom-practice/blob/main/practice/03-offline/README.md#try-f0709)
+**第一次学**　[CSP 如何决定一张网页能把请求发到哪里](https://github.com/BuiltByChance/browser-dom-practice/blob/main/learn/csp.md)
+
+**边做边看**　[01.03　同时排查页面策略、跨源读取和离线缓存](https://github.com/BuiltByChance/browser-dom-practice/blob/main/practice/03-offline/README.md#learn-f0709)　·　[独立练习与参考解法](https://github.com/BuiltByChance/browser-dom-practice/blob/main/practice/03-offline/README.md#try-f0709)
 
 CSP 由网站向浏览器声明页面允许使用的资源与执行方式。不同指令可以分别约束脚本、图片和由脚本发起的连接。
 
@@ -152,7 +170,9 @@ CSP 由网站向浏览器声明页面允许使用的资源与执行方式。不�
 
 ## CORS（Cross-Origin Resource Sharing，跨源资源共享）
 
-**实战讲解**　[01.03　同时排查页面策略、跨源读取和离线缓存](https://github.com/BuiltByChance/browser-dom-practice/blob/main/practice/03-offline/README.md#learn-f0710)　·　[独立练习与参考解法](https://github.com/BuiltByChance/browser-dom-practice/blob/main/practice/03-offline/README.md#try-f0710)
+**第一次学**　[CORS 为什么接口返回 200，页面却读不到数据](https://github.com/BuiltByChance/browser-dom-practice/blob/main/learn/cors.md)
+
+**边做边看**　[01.03　同时排查页面策略、跨源读取和离线缓存](https://github.com/BuiltByChance/browser-dom-practice/blob/main/practice/03-offline/README.md#learn-f0710)　·　[独立练习与参考解法](https://github.com/BuiltByChance/browser-dom-practice/blob/main/practice/03-offline/README.md#try-f0710)
 
 CORS 让服务器通过响应头告知浏览器哪些源能读取响应。某些跨源请求会先发送 `OPTIONS` 预检，确认方法和请求头是否获准。
 

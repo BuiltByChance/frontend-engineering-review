@@ -8,7 +8,9 @@
 
 ## CSS 预处理器（Preprocessor）
 
-**实战讲解**　[06.01　用 Sass 和 Less 编译同一枚库存标记](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/01-styles/README.md#learn-f0401)　·　[独立练习与参考解法](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/01-styles/README.md#try-f0401)
+**第一次学**　[CSS 预处理器在浏览器打开页面之前做了什么](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/learn/css-preprocessors.md)
+
+**边做边看**　[06.01　用 Sass 和 Less 编译同一枚库存标记](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/01-styles/README.md#learn-f0401)　·　[独立练习与参考解法](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/01-styles/README.md#try-f0401)
 
 预处理器在构建时把带变量、混入等扩展语法的源文件转换为 CSS，浏览器最终按普通 CSS 的层叠规则计算样式。
 
@@ -24,7 +26,9 @@
 
 ## Sass
 
-**实战讲解**　[06.01　用 Sass 和 Less 编译同一枚库存标记](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/01-styles/README.md#learn-f0402)　·　[独立练习与参考解法](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/01-styles/README.md#try-f0402)
+**第一次学**　[Sass 怎样把一条带参数的样式规则展开成两份 CSS](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/learn/sass.md)
+
+**边做边看**　[06.01　用 Sass 和 Less 编译同一枚库存标记](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/01-styles/README.md#learn-f0402)　·　[独立练习与参考解法](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/01-styles/README.md#try-f0402)
 
 Sass 扩展了 CSS 的组织与复用能力，常见的 SCSS 语法使用花括号。`@mixin` 可声明一组带参数的样式，`@include` 在使用处展开。
 
@@ -40,7 +44,9 @@ Sass 扩展了 CSS 的组织与复用能力，常见的 SCSS 语法使用花括�
 
 ## Less
 
-**实战讲解**　[06.01　用 Sass 和 Less 编译同一枚库存标记](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/01-styles/README.md#learn-f0403)　·　[独立练习与参考解法](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/01-styles/README.md#try-f0403)
+**第一次学**　[Less 中的 @ 和点号，分别表示变量、类还是可调用的规则](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/learn/less.md)
+
+**边做边看**　[06.01　用 Sass 和 Less 编译同一枚库存标记](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/01-styles/README.md#learn-f0403)　·　[独立练习与参考解法](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/01-styles/README.md#try-f0403)
 
 Less 用 `@` 声明变量，支持嵌套规则、参数化混入和条件判断。编译时可用统一参数生成样式变体。
 
@@ -56,7 +62,9 @@ Less 用 `@` 声明变量，支持嵌套规则、参数化混入和条件判断�
 
 ## CSS 模块化（样式作用域）
 
-**实战讲解**　[06.02　两个组件都叫 label，怎样避免互相覆盖](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/02-scope/README.md#learn-f0404)　·　[独立练习与参考解法](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/02-scope/README.md#try-f0404)
+**第一次学**　[CSS 模块化先问一件事，这条样式会选中谁](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/learn/css-scope.md)
+
+**边做边看**　[06.02　两个组件都叫 label，怎样避免互相覆盖](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/02-scope/README.md#learn-f0404)　·　[独立练习与参考解法](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/02-scope/README.md#try-f0404)
 
 样式模块化明确一段样式归哪个组件、哪些规则可以跨组件共享。常见做法有局部类名、组件封装以及单独维护主题变量。
 
@@ -72,7 +80,9 @@ Less 用 `@` 声明变量，支持嵌套规则、参数化混入和条件判断�
 
 ## CSS Modules
 
-**实战讲解**　[06.02　两个组件都叫 label，怎样避免互相覆盖](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/02-scope/README.md#learn-f0405)　·　[独立练习与参考解法](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/02-scope/README.md#try-f0405)
+**第一次学**　[CSS Modules 怎样让两个 .label 在同一页各管各的](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/learn/css-modules.md)
+
+**边做边看**　[06.02　两个组件都叫 label，怎样避免互相覆盖](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/02-scope/README.md#learn-f0405)　·　[独立练习与参考解法](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/02-scope/README.md#try-f0405)
 
 CSS Modules 默认把类名等标识限定在局部作用域。构建工具处理样式文件并导出局部名字与最终类名的映射。
 
@@ -88,7 +98,9 @@ CSS Modules 默认把类名等标识限定在局部作用域。构建工具处�
 
 ## CSS-in-JS
 
-**实战讲解**　[06.02　两个组件都叫 label，怎样避免互相覆盖](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/02-scope/README.md#learn-f0406)　·　[独立练习与参考解法](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/02-scope/README.md#try-f0406)
+**第一次学**　[CSS-in-JS 怎样根据传给组件的库存值决定背景色](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/learn/css-in-js.md)
+
+**边做边看**　[06.02　两个组件都叫 label，怎样避免互相覆盖](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/02-scope/README.md#learn-f0406)　·　[独立练习与参考解法](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/02-scope/README.md#try-f0406)
 
 CSS-in-JS 是用 JavaScript 描述和组织样式的一类方案。部分实现根据组件属性在运行时生成规则，另一些支持构建期提取。
 
@@ -104,7 +116,9 @@ CSS-in-JS 是用 JavaScript 描述和组织样式的一类方案。部分实现�
 
 ## CSS 框架（CSS Framework）
 
-**实战讲解**　[06.03　三种 CSS 框架完成同一张响应式周报](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/03-css/README.md#learn-f0407)　·　[独立练习与参考解法](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/03-css/README.md#try-f0407)
+**第一次学**　[CSS 框架为什么只加几个类名就能让卡片并排](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/learn/css-frameworks.md)
+
+**边做边看**　[06.03　三种 CSS 框架完成同一张响应式周报](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/03-css/README.md#learn-f0407)　·　[独立练习与参考解法](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/03-css/README.md#try-f0407)
 
 CSS 框架提供可复用的布局、断点、工具类或组件样式。使用前先看它要求的 HTML 结构，再判断哪些行为还需额外实现。
 
@@ -120,7 +134,9 @@ CSS 框架提供可复用的布局、断点、工具类或组件样式。使用�
 
 ## Bootstrap
 
-**实战讲解**　[06.03　三种 CSS 框架完成同一张响应式周报](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/03-css/README.md#learn-f0408)　·　[独立练习与参考解法](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/03-css/README.md#try-f0408)
+**第一次学**　[Bootstrap 怎么从十二份栅格走到可展开的两张卡](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/learn/bootstrap.md)
+
+**边做边看**　[06.03　三种 CSS 框架完成同一张响应式周报](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/03-css/README.md#learn-f0408)　·　[独立练习与参考解法](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/03-css/README.md#try-f0408)
 
 Bootstrap 提供响应式布局、组件样式和配套 JavaScript 插件。以第 5 版为例，折叠组件用数据属性关联触发按钮与目标区域。
 
@@ -136,7 +152,9 @@ Bootstrap 提供响应式布局、组件样式和配套 JavaScript 插件。以�
 
 ## Tailwind CSS
 
-**实战讲解**　[06.03　三种 CSS 框架完成同一张响应式周报](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/03-css/README.md#learn-f0409)　·　[独立练习与参考解法](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/03-css/README.md#try-f0409)
+**第一次学**　[Tailwind CSS 从类名到最终样式，中间经过了什么](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/learn/tailwind.md)
+
+**边做边看**　[06.03　三种 CSS 框架完成同一张响应式周报](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/03-css/README.md#learn-f0409)　·　[独立练习与参考解法](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/03-css/README.md#try-f0409)
 
 Tailwind CSS 用细粒度工具类组合样式。构建过程扫描指定源文件中的候选类名，为识别到的有效类生成 CSS。
 
@@ -152,7 +170,9 @@ Tailwind CSS 用细粒度工具类组合样式。构建过程扫描指定源文�
 
 ## Bulma
 
-**实战讲解**　[06.03　三种 CSS 框架完成同一张响应式周报](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/03-css/README.md#learn-f0410)　·　[独立练习与参考解法](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/03-css/README.md#try-f0410)
+**第一次学**　[Bulma 怎样用 columns 排列卡片，再让手机菜单可以开合](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/learn/bulma.md)
+
+**边做边看**　[06.03　三种 CSS 框架完成同一张响应式周报](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/03-css/README.md#learn-f0410)　·　[独立练习与参考解法](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/03-css/README.md#try-f0410)
 
 Bulma 提供布局和组件的 CSS 规则。响应式导航将菜单的显示状态交给类名控制，应用需要自行处理点击行为。
 
@@ -168,7 +188,9 @@ Bulma 提供布局和组件的 CSS 规则。响应式导航将菜单的显示状
 
 ## 前端组件库（UI Component Library）
 
-**实战讲解**　[05.06　用两套组件库实现同一个防重复提交按钮](https://github.com/BuiltByChance/ui-frameworks-practice/blob/main/practice/06-components/README.md#learn-f0411)　·　[独立练习与参考解法](https://github.com/BuiltByChance/ui-frameworks-practice/blob/main/practice/06-components/README.md#try-f0411)
+**第一次学**　[前端组件库交给你一个按钮，你还要写哪一半](https://github.com/BuiltByChance/ui-frameworks-practice/blob/main/learn/ui-components.md)
+
+**边做边看**　[05.06　用两套组件库实现同一个防重复提交按钮](https://github.com/BuiltByChance/ui-frameworks-practice/blob/main/practice/06-components/README.md#learn-f0411)　·　[独立练习与参考解法](https://github.com/BuiltByChance/ui-frameworks-practice/blob/main/practice/06-components/README.md#try-f0411)
 
 组件库将视觉规则与行为封装成有输入、事件和组合方式的组件。选型时要核对技术框架、交互需求、可访问性和主题能力。
 
@@ -184,7 +206,9 @@ Bulma 提供布局和组件的 CSS 规则。响应式导航将菜单的显示状
 
 ## Ant Design（antd）
 
-**实战讲解**　[05.06　用两套组件库实现同一个防重复提交按钮](https://github.com/BuiltByChance/ui-frameworks-practice/blob/main/practice/06-components/README.md#learn-f0412)　·　[独立练习与参考解法](https://github.com/BuiltByChance/ui-frameworks-practice/blob/main/practice/06-components/README.md#try-f0412)
+**第一次学**　[Ant Design 从按钮到表单，怎样拿到一份合格的输入](https://github.com/BuiltByChance/ui-frameworks-practice/blob/main/learn/ant-design.md)
+
+**边做边看**　[05.06　用两套组件库实现同一个防重复提交按钮](https://github.com/BuiltByChance/ui-frameworks-practice/blob/main/practice/06-components/README.md#learn-f0412)　·　[独立练习与参考解法](https://github.com/BuiltByChance/ui-frameworks-practice/blob/main/practice/06-components/README.md#try-f0412)
 
 Ant Design 的 React 表单组件用字段名连接控件和表单状态，并通过规则描述字段校验。表单实例可用于读取或更新字段。
 
@@ -200,7 +224,9 @@ Ant Design 的 React 表单组件用字段名连接控件和表单状态，并�
 
 ## Material-UI（现称 Material UI，MUI）
 
-**实战讲解**　[05.06　用两套组件库实现同一个防重复提交按钮](https://github.com/BuiltByChance/ui-frameworks-practice/blob/main/practice/06-components/README.md#learn-f0413)　·　[独立练习与参考解法](https://github.com/BuiltByChance/ui-frameworks-practice/blob/main/practice/06-components/README.md#try-f0413)
+**第一次学**　[Material UI（MUI）里颜色、输入和校验各归谁管](https://github.com/BuiltByChance/ui-frameworks-practice/blob/main/learn/mui.md)
+
+**边做边看**　[05.06　用两套组件库实现同一个防重复提交按钮](https://github.com/BuiltByChance/ui-frameworks-practice/blob/main/practice/06-components/README.md#learn-f0413)　·　[独立练习与参考解法](https://github.com/BuiltByChance/ui-frameworks-practice/blob/main/practice/06-components/README.md#try-f0413)
 
 Material UI 是面向 React 的组件库。通过 `createTheme` 配置调色板、字体和组件默认规则，再由 `ThemeProvider` 向子树提供主题。
 
@@ -216,7 +242,9 @@ Material UI 是面向 React 的组件库。通过 `createTheme` 配置调色板�
 
 ## Element UI
 
-**实战讲解**　[05.07　在 Vue 2 旧项目中维护 Element UI](https://github.com/BuiltByChance/ui-frameworks-practice/blob/main/practice/07-element/README.md#learn-f0414)　·　[独立练习与参考解法](https://github.com/BuiltByChance/ui-frameworks-practice/blob/main/practice/07-element/README.md#try-f0414)
+**第一次学**　[Element UI 旧页面里，为什么申请一本却收到两本的回执](https://github.com/BuiltByChance/ui-frameworks-practice/blob/main/learn/element-ui.md)
+
+**边做边看**　[05.07　在 Vue 2 旧项目中维护 Element UI](https://github.com/BuiltByChance/ui-frameworks-practice/blob/main/practice/07-element/README.md#learn-f0414)　·　[独立练习与参考解法](https://github.com/BuiltByChance/ui-frameworks-practice/blob/main/practice/07-element/README.md#try-f0414)
 
 Element UI 是面向 Vue 2 的组件库，常用于已有管理后台。使用 Vue 3 时可评估同一生态中的 Element Plus。
 

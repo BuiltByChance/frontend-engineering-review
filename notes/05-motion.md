@@ -8,7 +8,9 @@
 
 ## 前端动画（Web Animation）
 
-**实战讲解**　[06.04　一次数据变更，三种动效实现](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/04-motion/README.md#learn-f0501)　·　[独立练习与参考解法](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/04-motion/README.md#try-f0501)
+**第一次学**　[前端动画怎样让 20% 走到 80%，同时保证数字可信](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/learn/web-animation.md)
+
+**边做边看**　[06.04　一次数据变更，三种动效实现](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/04-motion/README.md#learn-f0501)　·　[独立练习与参考解法](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/04-motion/README.md#try-f0501)
 
 动画在一段时间内改变元素的可表现属性，用时长、缓动和起止状态表达变化。应避免每一帧都触发昂贵的布局与绘制。
 
@@ -24,7 +26,9 @@
 
 ## GSAP
 
-**实战讲解**　[06.04　一次数据变更，三种动效实现](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/04-motion/README.md#learn-f0502)　·　[独立练习与参考解法](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/04-motion/README.md#try-f0502)
+**第一次学**　[GSAP 怎样把两段动作排在同一条时间线上](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/learn/gsap.md)
+
+**边做边看**　[06.04　一次数据变更，三种动效实现](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/04-motion/README.md#learn-f0502)　·　[独立练习与参考解法](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/04-motion/README.md#try-f0502)
 
 GSAP 的时间线把多段补间动画放到同一个时间轴上，可以控制先后、重叠和标签，并对整段序列进行暂停、倒放或跳转。
 
@@ -40,7 +44,9 @@ GSAP 的时间线把多段补间动画放到同一个时间轴上，可以控制
 
 ## Framer Motion（现称 Motion for React）
 
-**实战讲解**　[06.04　一次数据变更，三种动效实现](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/04-motion/README.md#learn-f0503)　·　[独立练习与参考解法](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/04-motion/README.md#try-f0503)
+**第一次学**　[Framer Motion（Motion for React）如何让组件在消失前动完](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/learn/motion-react.md)
+
+**边做边看**　[06.04　一次数据变更，三种动效实现](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/04-motion/README.md#learn-f0503)　·　[独立练习与参考解法](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/04-motion/README.md#try-f0503)
 
 Motion for React 为组件声明进场、更新和离场动画。`AnimatePresence` 根据子元素的移除保留离场节点，直到 `exit` 动画完成。
 
@@ -56,7 +62,9 @@ Motion for React 为组件声明进场、更新和离场动画。`AnimatePresenc
 
 ## Anime.js
 
-**实战讲解**　[06.04　一次数据变更，三种动效实现](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/04-motion/README.md#learn-f0504)　·　[独立练习与参考解法](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/04-motion/README.md#try-f0504)
+**第一次学**　[Anime.js 如何让三根进度条依次出发](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/learn/animejs.md)
+
+**边做边看**　[06.04　一次数据变更，三种动效实现](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/04-motion/README.md#learn-f0504)　·　[独立练习与参考解法](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/04-motion/README.md#try-f0504)
 
 Anime.js 可以为一组目标分配不同的动画参数。`stagger()` 按目标顺序或空间关系计算错开的数值，适合逐项出现等效果。
 
@@ -72,7 +80,9 @@ Anime.js 可以为一组目标分配不同的动画参数。`stagger()` 按目�
 
 ## 前端图表库（Charting Libraries）
 
-**实战讲解**　[06.05　同一张销量表，分别用 D3、Chart.js 和 ECharts 更新](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/05-charts/README.md#learn-f0505)　·　[独立练习与参考解法](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/05-charts/README.md#try-f0505)
+**第一次学**　[前端图表库接到三个数字以后，怎样把它们画成能比较的图](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/learn/chart-libraries.md)
+
+**边做边看**　[06.05　同一张销量表，分别用 D3、Chart.js 和 ECharts 更新](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/05-charts/README.md#learn-f0505)　·　[独立练习与参考解法](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/05-charts/README.md#try-f0505)
 
 图表库把数据映射为长度、位置、颜色等图形属性，并处理坐标轴和交互。先确定读者要比较什么，再选图形和展示方式。
 
@@ -88,7 +98,9 @@ Anime.js 可以为一组目标分配不同的动画参数。`stagger()` 按目�
 
 ## D3.js（D3）
 
-**实战讲解**　[06.05　同一张销量表，分别用 D3、Chart.js 和 ECharts 更新](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/05-charts/README.md#learn-f0506)　·　[独立练习与参考解法](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/05-charts/README.md#try-f0506)
+**第一次学**　[D3.js 如何让数据找到自己的矩形，换顺序以后还认得它](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/learn/d3.md)
+
+**边做边看**　[06.05　同一张销量表，分别用 D3、Chart.js 和 ECharts 更新](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/05-charts/README.md#learn-f0506)　·　[独立练习与参考解法](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/05-charts/README.md#try-f0506)
 
 D3 提供选择、数据绑定和比例尺等基础工具。数据连接按键匹配数据与元素，可分别处理新增、更新和移除。
 
@@ -104,7 +116,9 @@ D3 提供选择、数据绑定和比例尺等基础工具。数据连接按键�
 
 ## Chart.js
 
-**实战讲解**　[06.05　同一张销量表，分别用 D3、Chart.js 和 ECharts 更新](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/05-charts/README.md#learn-f0507)　·　[独立练习与参考解法](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/05-charts/README.md#try-f0507)
+**第一次学**　[Chart.js 换一周数据时，为什么要同时更新两组数组](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/learn/chartjs.md)
+
+**边做边看**　[06.05　同一张销量表，分别用 D3、Chart.js 和 ECharts 更新](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/05-charts/README.md#learn-f0507)　·　[独立练习与参考解法](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/05-charts/README.md#try-f0507)
 
 Chart.js 根据图表类型、标签、数据集和配置在 Canvas 上绘图，适合常见的折线、柱状等统计图。
 
@@ -120,7 +134,9 @@ Chart.js 根据图表类型、标签、数据集和配置在 Canvas 上绘图，
 
 ## ECharts（Apache ECharts）
 
-**实战讲解**　[06.05　同一张销量表，分别用 D3、Chart.js 和 ECharts 更新](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/05-charts/README.md#learn-f0508)　·　[独立练习与参考解法](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/05-charts/README.md#try-f0508)
+**第一次学**　[Apache ECharts 怎样靠一份配置描述可以更新的图](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/learn/echarts.md)
+
+**边做边看**　[06.05　同一张销量表，分别用 D3、Chart.js 和 ECharts 更新](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/05-charts/README.md#learn-f0508)　·　[独立练习与参考解法](https://github.com/BuiltByChance/css-dataviz-practice/blob/main/practice/05-charts/README.md#try-f0508)
 
 Apache ECharts 通过选项对象描述坐标轴、系列和交互。用 `setOption` 更新同一图表实例时，可以合并配置并表现数据变化。
 

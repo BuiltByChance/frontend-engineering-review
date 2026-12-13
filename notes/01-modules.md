@@ -8,7 +8,9 @@
 
 ## 前端工程化
 
-**实战讲解**　[04.01　把同一段逻辑交给三个运行时与三种模块系统](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/01-modules/README.md#learn-f0101)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/01-modules/README.md#try-f0101)
+**第一次学**　[前端工程化从「换一台电脑还能算对吗」开始](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/learn/frontend-engineering.md)
+
+**边做边看**　[04.01　把同一段逻辑交给三个运行时与三种模块系统](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/01-modules/README.md#learn-f0101)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/01-modules/README.md#try-f0101)
 
 把依赖安装、源代码转换、校验、测试和交付固定为可重复的步骤。每一步都要明确输入、产物和失败条件。
 
@@ -24,7 +26,9 @@
 
 ## 前端模块化
 
-**实战讲解**　[04.01　把同一段逻辑交给三个运行时与三种模块系统](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/01-modules/README.md#learn-f0102)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/01-modules/README.md#try-f0102)
+**第一次学**　[前端模块化怎么决定一段代码该放在哪个文件](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/learn/modularity.md)
+
+**边做边看**　[04.01　把同一段逻辑交给三个运行时与三种模块系统](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/01-modules/README.md#learn-f0102)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/01-modules/README.md#try-f0102)
 
 把程序按职责拆分，模块只导出外部需要的接口。导入关系构成依赖图，决定哪些代码需要一起加载。
 
@@ -40,7 +44,9 @@
 
 ## ES Modules（ESM）
 
-**实战讲解**　[04.01　把同一段逻辑交给三个运行时与三种模块系统](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/01-modules/README.md#learn-f0103)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/01-modules/README.md#try-f0103)
+**第一次学**　[ES Modules 的 import 怎样找到文件里的函数](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/learn/esm.md)
+
+**边做边看**　[04.01　把同一段逻辑交给三个运行时与三种模块系统](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/01-modules/README.md#learn-f0103)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/01-modules/README.md#try-f0103)
 
 ES 标准模块用 `export` 声明接口，用静态 `import` 建立可分析的依赖关系。导入方读取的是导出方维护的实时绑定。
 
@@ -56,7 +62,9 @@ ES 标准模块用 `export` 声明接口，用静态 `import` 建立可分析的
 
 ## CommonJS（CJS）
 
-**实战讲解**　[04.01　把同一段逻辑交给三个运行时与三种模块系统](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/01-modules/README.md#learn-f0104)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/01-modules/README.md#try-f0104)
+**第一次学**　[CommonJS 中 require 取到什么，为什么给 exports 赋值没生效](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/learn/commonjs.md)
+
+**边做边看**　[04.01　把同一段逻辑交给三个运行时与三种模块系统](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/01-modules/README.md#learn-f0104)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/01-modules/README.md#try-f0104)
 
 Node.js 的传统模块机制用 `require()` 同步取得模块导出值。每个文件有私有作用域，首次加载后通常按解析后的文件名缓存。
 
@@ -72,7 +80,9 @@ Node.js 的传统模块机制用 `require()` 同步取得模块导出值。每�
 
 ## AMD（Asynchronous Module Definition）
 
-**实战讲解**　[04.01　把同一段逻辑交给三个运行时与三种模块系统](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/01-modules/README.md#learn-f0105)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/01-modules/README.md#try-f0105)
+**第一次学**　[AMD 怎样让浏览器等到依赖下载完再执行代码](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/learn/amd.md)
+
+**边做边看**　[04.01　把同一段逻辑交给三个运行时与三种模块系统](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/01-modules/README.md#learn-f0105)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/01-modules/README.md#try-f0105)
 
 AMD 用依赖列表和工厂函数描述模块。RequireJS 等加载器可以异步取得浏览器端脚本，等依赖就绪再调用工厂函数。
 
@@ -88,7 +98,9 @@ AMD 用依赖列表和工厂函数描述模块。RequireJS 等加载器可以异
 
 ## JavaScript 运行时（Runtime）
 
-**实战讲解**　[04.01　把同一段逻辑交给三个运行时与三种模块系统](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/01-modules/README.md#learn-f0106)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/01-modules/README.md#try-f0106)
+**第一次学**　[JavaScript 运行时为什么能执行乘法，却找不到网页](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/learn/js-runtime.md)
+
+**边做边看**　[04.01　把同一段逻辑交给三个运行时与三种模块系统](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/01-modules/README.md#learn-f0106)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/01-modules/README.md#try-f0106)
 
 运行时把执行语言的引擎和宿主提供的能力组合在一起。语言规定表达式如何求值，宿主决定哪些外部资源可用。
 
@@ -104,7 +116,9 @@ AMD 用依赖列表和工厂函数描述模块。RequireJS 等加载器可以异
 
 ## Node.js
 
-**实战讲解**　[04.01　把同一段逻辑交给三个运行时与三种模块系统](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/01-modules/README.md#learn-f0107)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/01-modules/README.md#try-f0107)
+**第一次学**　[Node.js 从运行一个脚本到读文件、提供一个网页接口](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/learn/nodejs.md)
+
+**边做边看**　[04.01　把同一段逻辑交给三个运行时与三种模块系统](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/01-modules/README.md#learn-f0107)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/01-modules/README.md#try-f0107)
 
 Node.js 让 JavaScript 在浏览器之外运行，提供文件系统、网络和进程等接口，常用于服务端程序和前端构建脚本。
 
@@ -120,7 +134,9 @@ Node.js 让 JavaScript 在浏览器之外运行，提供文件系统、网络和
 
 ## Bun
 
-**实战讲解**　[04.01　把同一段逻辑交给三个运行时与三种模块系统](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/01-modules/README.md#learn-f0108)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/01-modules/README.md#try-f0108)
+**第一次学**　[Bun 怎样运行已有脚本，并为一个函数写两种测试](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/learn/bun.md)
+
+**边做边看**　[04.01　把同一段逻辑交给三个运行时与三种模块系统](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/01-modules/README.md#learn-f0108)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/01-modules/README.md#try-f0108)
 
 Bun 将 JavaScript 运行时、依赖安装、测试和打包工具放进同一套命令，也能直接运行包含 TypeScript 语法的文件。
 
@@ -136,7 +152,9 @@ Bun 将 JavaScript 运行时、依赖安装、测试和打包工具放进同一�
 
 ## Deno
 
-**实战讲解**　[04.01　把同一段逻辑交给三个运行时与三种模块系统](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/01-modules/README.md#learn-f0109)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/01-modules/README.md#try-f0109)
+**第一次学**　[Deno 为什么能算出金额，却不能直接读取订单文件](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/learn/deno.md)
+
+**边做边看**　[04.01　把同一段逻辑交给三个运行时与三种模块系统](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/01-modules/README.md#learn-f0109)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/01-modules/README.md#try-f0109)
 
 Deno 为文件、网络等敏感操作设置权限边界。脚本可使用标准 Web API，读取本地数据等操作则需要相应授权。
 
@@ -152,7 +170,9 @@ Deno 为文件、网络等敏感操作设置权限边界。脚本可使用标准
 
 ## TypeScript（JavaScript 的类型超集）
 
-**实战讲解**　[04.02　给订单金额加上静态检查和运行时边界](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/02-types/README.md#learn-f0110)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/02-types/README.md#try-f0110)
+**第一次学**　[TypeScript 如何让一个错误在页面打开前就暴露](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/learn/typescript.md)
+
+**边做边看**　[04.02　给订单金额加上静态检查和运行时边界](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/02-types/README.md#learn-f0110)　·　[独立练习与参考解法](https://github.com/BuiltByChance/frontend-engineering-review/blob/main/practice/02-types/README.md#try-f0110)
 
 TypeScript 在 JavaScript 之上加入静态类型检查和类型推断。编译成 JavaScript 时，多数纯类型信息会被擦除。
 
