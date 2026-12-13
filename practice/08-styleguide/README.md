@@ -1,6 +1,6 @@
 # 08　维护 Markdown 与组件并排的 Styleguidist 手册
 
-[← 上一章](../07-stories/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-08)　·　[下一章 →](../09-performance/README.md)
+[← 上一章](../07-stories/README.md)　·　[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-08)　·　[下一章 →](../09-performance/README.md)
 
 **验收目标**　读懂已有 Styleguidist 项目的组件发现规则，增加一段可执行的用法并核对静态手册。
 
@@ -17,6 +17,8 @@
 </details>
 
 <a id="learn-f0610"></a>
+
+**先读懂这一步**　[Styleguidist](../../learn/styleguidist.md)
 
 <details>
 <summary>先修回顾与原始资料 · Styleguidist</summary>
@@ -81,4 +83,4 @@ Styleguidist 根据 components 模式查找组件，读取描述和相邻 Markdo
 
 ---
 
-[← 上一章](../07-stories/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-08)　·　[下一章 →](../09-performance/README.md)
+[← 上一章](../07-stories/README.md)　·　[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-08)　·　[下一章 →](../09-performance/README.md)

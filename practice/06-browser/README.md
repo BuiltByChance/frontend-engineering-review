@@ -1,6 +1,6 @@
 # 06　用 Cypress 验收浏览器里的真实操作
 
-[← 上一章](../05-check/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-06)　·　[下一章 →](../07-stories/README.md)
+[← 上一章](../05-check/README.md)　·　[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-06)　·　[下一章 →](../07-stories/README.md)
 
 **验收目标**　在真实页面点击、等待具体请求、核对 DOM，并让失败分支稳定可复现。
 
@@ -18,6 +18,8 @@
 </details>
 
 <a id="learn-f0604"></a>
+
+**先读懂这一步**　[Cypress](../../learn/cypress.md)
 
 <details>
 <summary>先修回顾与原始资料 · Cypress</summary>
@@ -105,4 +107,4 @@ Cypress 会把命令排入队列。第一条只观察真实的 /quote.json，先
 
 ---
 
-[← 上一章](../05-check/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-06)　·　[下一章 →](../07-stories/README.md)
+[← 上一章](../05-check/README.md)　·　[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-06)　·　[下一章 →](../07-stories/README.md)

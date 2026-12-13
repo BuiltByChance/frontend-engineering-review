@@ -1,6 +1,6 @@
 # 02　给订单金额加上静态检查和运行时边界
 
-[← 上一章](../01-modules/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-02)　·　[下一章 →](../03-packages/README.md)
+[← 上一章](../01-modules/README.md)　·　[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-02)　·　[下一章 →](../03-packages/README.md)
 
 **验收目标**　故意写错一个联合类型分支，观察两种工具的差异，再让不可信的 JSON 在边界处被拒绝。
 
@@ -19,6 +19,8 @@
 ## TypeScript 让哪些错误提前暴露
 
 <a id="learn-f0110"></a>
+
+**先读懂这一步**　[TypeScript](../../learn/typescript.md)
 
 <details>
 <summary>先修回顾与原始资料 · TypeScript</summary>
@@ -66,6 +68,8 @@ for (const text of ['{"price":1250,"count":3}','{"price":1250,"count":"3"}']) {
 ## 编译、转译和类型检查分别观察什么
 
 <a id="learn-f0205"></a><a id="learn-f0206"></a>
+
+**先读懂这一步**　[编译器与转译器](../../learn/compilers.md)　·　[Babel](../../learn/babel.md)
 
 <details>
 <summary>先修回顾与原始资料 · 编译器与转译器 / Babel</summary>
@@ -177,4 +181,4 @@ Babel 的 TypeScript 预设主要移除类型。保留刚才的错误分支，�
 
 ---
 
-[← 上一章](../01-modules/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-02)　·　[下一章 →](../03-packages/README.md)
+[← 上一章](../01-modules/README.md)　·　[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-02)　·　[下一章 →](../03-packages/README.md)

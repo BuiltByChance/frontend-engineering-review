@@ -1,6 +1,6 @@
 # 04　五种构建工具，共用一个验收页面
 
-[← 上一章](../03-packages/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-04)　·　[下一章 →](../05-check/README.md)
+[← 上一章](../03-packages/README.md)　·　[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-04)　·　[下一章 →](../05-check/README.md)
 
 **验收目标**　确定入口、跟随 import 找到依赖、检查输出目录和脚本加载方式，再用同一组输入验证五份结果。
 
@@ -22,6 +22,8 @@
 ## 建立对照组
 
 <a id="learn-f0207"></a>
+
+**先读懂这一步**　[前端构建工具](../../learn/build-tools.md)
 
 <details>
 <summary>先修回顾与原始资料 · 前端构建工具</summary>
@@ -60,6 +62,8 @@ output.textContent = (amount(1250,3)/100).toFixed(2)+' 元';
 
 <a id="learn-f0208"></a>
 
+**先读懂这一步**　[webpack](../../learn/webpack.md)
+
 <details>
 <summary>先修回顾与原始资料 · webpack</summary>
 
@@ -85,6 +89,8 @@ module.exports={
 
 <a id="learn-f0209"></a>
 
+**先读懂这一步**　[Vite](../../learn/vite.md)
+
 <details>
 <summary>先修回顾与原始资料 · Vite</summary>
 
@@ -99,6 +105,8 @@ module.exports={
 ## Rollup 按目标格式输出
 
 <a id="learn-f0210"></a>
+
+**先读懂这一步**　[Rollup](../../learn/rollup.md)
 
 <details>
 <summary>先修回顾与原始资料 · Rollup</summary>
@@ -115,6 +123,8 @@ module.exports={
 
 <a id="learn-f0211"></a>
 
+**先读懂这一步**　[esbuild](../../learn/esbuild.md)
+
 <details>
 <summary>先修回顾与原始资料 · esbuild</summary>
 
@@ -129,6 +139,8 @@ module.exports={
 ## Rspack 用相同边界验收迁移
 
 <a id="learn-f0212"></a>
+
+**先读懂这一步**　[Rspack](../../learn/rspack.md)
 
 <details>
 <summary>先修回顾与原始资料 · Rspack</summary>
@@ -279,4 +291,4 @@ if(['webpack','rollup','esbuild','rspack'].includes(selected)){
 
 ---
 
-[← 上一章](../03-packages/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-04)　·　[下一章 →](../05-check/README.md)
+[← 上一章](../03-packages/README.md)　·　[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-04)　·　[下一章 →](../05-check/README.md)

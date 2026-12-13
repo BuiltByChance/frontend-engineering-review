@@ -1,6 +1,6 @@
 # 07　用 Storybook 固定容易漏掉的界面状态
 
-[← 上一章](../06-browser/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-07)　·　[下一章 →](../08-styleguide/README.md)
+[← 上一章](../06-browser/README.md)　·　[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-07)　·　[下一章 →](../08-styleguide/README.md)
 
 **验收目标**　独立展示正常、缺货、等待三种按钮，核对文字与 disabled 状态，构建可交付的静态组件目录。
 
@@ -17,6 +17,8 @@
 </details>
 
 <a id="learn-f0608"></a><a id="learn-f0609"></a>
+
+**先读懂这一步**　[前端文档生成](../../learn/component-docs.md)　·　[Storybook](../../learn/storybook.md)
 
 <details>
 <summary>先修回顾与原始资料 · 前端文档生成 / Storybook</summary>
@@ -118,4 +120,4 @@ export const Pending={args:{pending:true}};
 
 ---
 
-[← 上一章](../06-browser/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-07)　·　[下一章 →](../08-styleguide/README.md)
+[← 上一章](../06-browser/README.md)　·　[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-07)　·　[下一章 →](../08-styleguide/README.md)

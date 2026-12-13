@@ -1,6 +1,6 @@
 # 01　把同一段逻辑交给三个运行时与三种模块系统
 
-[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-01)　·　[下一章 →](../02-types/README.md)
+[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-01)　·　[下一章 →](../02-types/README.md)
 
 **验收目标**　在不同宿主中调用金额函数，区分模块加载、运行时权限与页面操作，定位一次加载失败。
 
@@ -26,6 +26,8 @@
 ## 工程化从一个可复核的行为开始
 
 <a id="learn-f0101"></a><a id="learn-f0102"></a><a id="learn-f0106"></a>
+
+**先读懂这一步**　[前端工程化](../../learn/frontend-engineering.md)　·　[前端模块化](../../learn/modularity.md)　·　[JavaScript 运行时](../../learn/js-runtime.md)
 
 <details>
 <summary>先修回顾与原始资料 · 前端工程化 / 前端模块化 / JavaScript 运行时</summary>
@@ -63,6 +65,8 @@ export function amount(price, count) {
 ## ESM、CommonJS 与 AMD 在哪一步解析依赖
 
 <a id="learn-f0103"></a><a id="learn-f0104"></a><a id="learn-f0105"></a>
+
+**先读懂这一步**　[ES Modules](../../learn/esm.md)　·　[CommonJS](../../learn/commonjs.md)　·　[AMD](../../learn/amd.md)
 
 <details>
 <summary>先修回顾与原始资料 · ES Modules / CommonJS / AMD</summary>
@@ -153,6 +157,8 @@ python serve.py
 ## 同一份 ESM，在三个运行时多走一步
 
 <a id="learn-f0107"></a><a id="learn-f0108"></a><a id="learn-f0109"></a>
+
+**先读懂这一步**　[Node.js](../../learn/nodejs.md)　·　[Bun](../../learn/bun.md)　·　[Deno](../../learn/deno.md)
 
 <details>
 <summary>先修回顾与原始资料 · Node.js / Bun / Deno</summary>
@@ -348,4 +354,4 @@ console.log(amount(price,count));
 
 ---
 
-[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-01)　·　[下一章 →](../02-types/README.md)
+[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-01)　·　[下一章 →](../02-types/README.md)

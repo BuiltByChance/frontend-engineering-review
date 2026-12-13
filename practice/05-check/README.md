@@ -1,6 +1,6 @@
 # 05　让四类检查各自发现一个问题
 
-[← 上一章](../04-build/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-05)　·　[下一章 →](../06-browser/README.md)
+[← 上一章](../04-build/README.md)　·　[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-05)　·　[下一章 →](../06-browser/README.md)
 
 **验收目标**　能为纯函数写边界断言、验证异步结果，并分清格式错误、静态问题和业务失败。
 
@@ -22,6 +22,8 @@
 ## 静态检查和格式化
 
 <a id="learn-f0605"></a><a id="learn-f0606"></a><a id="learn-f0607"></a>
+
+**先读懂这一步**　[前端代码质量](../../learn/code-quality.md)　·　[ESLint](../../learn/eslint.md)　·　[Prettier](../../learn/prettier.md)
 
 <details>
 <summary>先修回顾与原始资料 · 前端代码质量 / ESLint / Prettier</summary>
@@ -72,6 +74,8 @@ Prettier 根据语法重新打印文本。仅把 price 后面的逗号和空格�
 
 <a id="learn-f0601"></a><a id="learn-f0602"></a>
 
+**先读懂这一步**　[前端测试](../../learn/frontend-testing.md)　·　[Jest](../../learn/jest.md)
+
 <details>
 <summary>先修回顾与原始资料 · 前端测试 / Jest</summary>
 
@@ -104,6 +108,8 @@ test('拒绝溢出',()=>expect(()=>amount(Number.MAX_SAFE_INTEGER,2)).toThrow(Ra
 ## Mocha 与断言库配合
 
 <a id="learn-f0603"></a>
+
+**先读懂这一步**　[Mocha](../../learn/mocha.md)
 
 <details>
 <summary>先修回顾与原始资料 · Mocha</summary>
@@ -240,4 +246,4 @@ Jest 补 `test('拒绝字符串价格', () => expect(() => amount('1250',3)).toT
 
 ---
 
-[← 上一章](../04-build/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-05)　·　[下一章 →](../06-browser/README.md)
+[← 上一章](../04-build/README.md)　·　[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-05)　·　[下一章 →](../06-browser/README.md)

@@ -1,6 +1,6 @@
 # 03　用 npm、Yarn 和 pnpm 重建同一棵依赖树
 
-[← 上一章](../02-types/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-03)　·　[下一章 →](../04-build/README.md)
+[← 上一章](../02-types/README.md)　·　[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-03)　·　[下一章 →](../04-build/README.md)
 
 **验收目标**　从零产生锁文件，按锁重建，并能解释为什么同一个 require 在某个终端找不到包。
 
@@ -17,6 +17,8 @@
 ## 先弄清三份东西
 
 <a id="learn-f0201"></a>
+
+**先读懂这一步**　[包管理器](../../learn/package-manager.md)
 
 <details>
 <summary>先修回顾与原始资料 · 包管理器</summary>
@@ -55,6 +57,8 @@ console.log(due.toFixed(2));
 
 <a id="learn-f0202"></a>
 
+**先读懂这一步**　[npm](../../learn/npm.md)
+
 <details>
 <summary>先修回顾与原始资料 · npm</summary>
 
@@ -78,6 +82,8 @@ npm test
 
 <a id="learn-f0203"></a>
 
+**先读懂这一步**　[Yarn](../../learn/yarn.md)
+
 <details>
 <summary>先修回顾与原始资料 · Yarn</summary>
 
@@ -100,6 +106,8 @@ yarn node check.cjs
 ## pnpm 的存储与链接
 
 <a id="learn-f0204"></a>
+
+**先读懂这一步**　[pnpm](../../learn/pnpm.md)
 
 <details>
 <summary>先修回顾与原始资料 · pnpm</summary>
@@ -199,4 +207,4 @@ Yarn 4 成功安装却没有 node_modules，如何证明 decimal.js 可以被项
 
 ---
 
-[← 上一章](../02-types/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-03)　·　[下一章 →](../04-build/README.md)
+[← 上一章](../02-types/README.md)　·　[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-03)　·　[下一章 →](../04-build/README.md)

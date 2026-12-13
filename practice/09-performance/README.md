@@ -1,6 +1,6 @@
 # 09　用一处可观察的布局偏移练习性能优化
 
-[← 上一章](../08-styleguide/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-09)
+[← 上一章](../08-styleguide/README.md)　·　[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-09)
 
 **验收目标**　在相同页面做单变量对照，解释 CLS 变化，区分实验室负载与真实用户交互指标。
 
@@ -18,6 +18,8 @@
 ## 先复现再改
 
 <a id="learn-f0701"></a>
+
+**先读懂这一步**　[前端性能优化](../../learn/web-performance.md)
 
 <details>
 <summary>先修回顾与原始资料 · 前端性能优化</summary>
@@ -74,6 +76,8 @@ setTimeout(()=>{offer.textContent='新书预告 · 周五上架'},1100);
 
 <a id="learn-f0702"></a>
 
+**先读懂这一步**　[Lighthouse](../../learn/lighthouse.md)
+
 <details>
 <summary>先修回顾与原始资料 · Lighthouse</summary>
 
@@ -110,6 +114,8 @@ for(const file of ['before.json','after.json']){
 ## Web Vitals 看用户真正经历的过程
 
 <a id="learn-f0703"></a>
+
+**先读懂这一步**　[Web Vitals 与 Core Web Vitals](../../learn/web-vitals.md)
 
 <details>
 <summary>先修回顾与原始资料 · Web Vitals 与 Core Web Vitals</summary>
@@ -194,4 +200,4 @@ compare.cjs 默认读取 before.json 和 after.json。先解决路径与报告�
 
 ---
 
-[← 上一章](../08-styleguide/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-09)
+[← 上一章](../08-styleguide/README.md)　·　[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-09)

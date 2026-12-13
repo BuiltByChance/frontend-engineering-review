@@ -1,5 +1,9 @@
 # 前端构建与质量保障实战笔记
 
+先让两个文件合作算票价，再把代码交给不同工具。保留相同输入，观察它们分别改变了文件、运行方式还是检查结果。
+
+**第一次学**　[从保存文件、运行命令开始](learn/basics/README.md)　·　[第 1 篇　前端工程化从「换一台电脑还能算对吗」开始](learn/frontend-engineering.md)　·　[全部 35 篇讲解](learn/README.md)
+
 同一个购物车有四类问题。终端能算出结果，浏览器却加载失败。类型检查没有通过，转译器却有输出。构建成功，用户却点不到按钮。页面第一次正常，第二次却读了旧数据。下面从源码出发，在每一层观察可以独立检查的证据。
 
 **准备**　建议 Node.js 24、npm、Python 3 与 Chrome。首次安装各章依赖需要网络。Bun、Deno、Yarn 和 pnpm 只在对应对照实验用到。每章使用自己的 package.json，先进入具体目录，再执行相应安装命令。
@@ -7,6 +11,46 @@
 [下载源码与笔记 ZIP](https://github.com/BuiltByChance/frontend-engineering-review/archive/refs/heads/main.zip)　·　[首次运行指南](https://github.com/BuiltByChance/web-protocols-review/blob/main/GETTING_STARTED.md)　·　[按词查找](practice/index.md)　·　[闭卷自测](practice/quiz.md)　·　[离线阅读](https://github.com/BuiltByChance/frontend-engineering-review/raw/refs/heads/main/workshop.html)　·　[18 个专题总目录](https://github.com/BuiltByChance/web-protocols-review/blob/main/WORKSHOPS.md)
 
 **9 章 · 35 个条目 · 35 道分项练习与对应解法 · 1 道改错挑战 · 1 项综合验收**
+
+## 按技术从头看
+
+先看讲解中的例子，合上答案自己改一个条件，再到配套实作对照源码。
+
+**01　把同一段逻辑交给三个运行时与三种模块系统**
+
+[前端工程化](learn/frontend-engineering.md)　·　[前端模块化](learn/modularity.md)　·　[JavaScript 运行时](learn/js-runtime.md)　·　[ES Modules](learn/esm.md)　·　[CommonJS](learn/commonjs.md)　·　[AMD](learn/amd.md)　·　[Node.js](learn/nodejs.md)　·　[Bun](learn/bun.md)　·　[Deno](learn/deno.md)
+
+**02　给订单金额加上静态检查和运行时边界**
+
+[TypeScript](learn/typescript.md)　·　[编译器与转译器](learn/compilers.md)　·　[Babel](learn/babel.md)
+
+**03　用 npm、Yarn 和 pnpm 重建同一棵依赖树**
+
+[包管理器](learn/package-manager.md)　·　[npm](learn/npm.md)　·　[Yarn](learn/yarn.md)　·　[pnpm](learn/pnpm.md)
+
+**04　五种构建工具，共用一个验收页面**
+
+[前端构建工具](learn/build-tools.md)　·　[webpack](learn/webpack.md)　·　[Vite](learn/vite.md)　·　[Rollup](learn/rollup.md)　·　[esbuild](learn/esbuild.md)　·　[Rspack](learn/rspack.md)
+
+**05　让四类检查各自发现一个问题**
+
+[前端代码质量](learn/code-quality.md)　·　[ESLint](learn/eslint.md)　·　[Prettier](learn/prettier.md)　·　[前端测试](learn/frontend-testing.md)　·　[Jest](learn/jest.md)　·　[Mocha](learn/mocha.md)
+
+**06　用 Cypress 验收浏览器里的真实操作**
+
+[Cypress](learn/cypress.md)
+
+**07　用 Storybook 固定容易漏掉的界面状态**
+
+[前端文档生成](learn/component-docs.md)　·　[Storybook](learn/storybook.md)
+
+**08　维护 Markdown 与组件并排的 Styleguidist 手册**
+
+[Styleguidist](learn/styleguidist.md)
+
+**09　用一处可观察的布局偏移练习性能优化**
+
+[前端性能优化](learn/web-performance.md)　·　[Lighthouse](learn/lighthouse.md)　·　[Web Vitals 与 Core Web Vitals](learn/web-vitals.md)
 
 ## 第一次动手
 
